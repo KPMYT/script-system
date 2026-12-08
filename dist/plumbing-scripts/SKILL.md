@@ -5,7 +5,7 @@ description: "Script steps for the operator's plumbing channels (Roger the Pipe 
 
 # Plumbing scripts (the simple way)
 
-**Version:** 2026-12-08 (library commit 3ccb2e6) (P24: one free cheat-sheet CTA, no book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro. P25: the reference transcript, TOPIC or FORMAT). Before that, 2026-11-15 (P22: 14 minutes and up) and 2026-11-06 (P21: the simple way; blind test iter-09: one page plus one real model scored 8.0 against 6.2).
+**Version:** 2026-12-08 (library commit b3e3b39) (P24: one free cheat-sheet CTA, no book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro. P25: the reference transcript, TOPIC or FORMAT). Before that, 2026-11-15 (P22: 14 minutes and up) and 2026-11-06 (P21: the simple way; blind test iter-09: one page plus one real model scored 8.0 against 6.2).
 
 **This pack replaces `core/workflow.md` sections 2 to 6 for the four plumbing channels.** START and the channel question (section 1) stay as they are. None of the other core files are read for these channels: everything the writer needs is here, on the channel's one page, in the cheat sheets and in one transcript.
 
@@ -49,7 +49,7 @@ Every video has **exactly one** free cheat sheet. Viewers find it in the top lin
    3. prevention and routines (02)
    4. a comparison of household cleaners (04)
    5. the general sheet (00)
-3. **Not sure?** Use Sheet 00, the Home Plumbing Survival Sheet. **Never invent a new sheet.**
+3. **Not sure?** Use Sheet 00, the Home Plumbing Survival Cheat Sheet. **Never invent a new sheet.**
 4. **Read the chosen sheet in full** before writing.
 5. **The brief and the reference always win over the sheet** (operator, 2026-12-08: "the brief / comeptitors transcript always wins"). Where they differ from the sheet on a fact, a dose, a method or how often, the script follows the brief or the reference, and the sheet is never a reason to stop or to change a line. The sheet only decides the CTA: take its beat 3 from a part of the sheet that the script agrees with.
 
@@ -57,7 +57,7 @@ Examples:
 - "Pour Hydrogen Peroxide Into Your Toilet Tank": 03 Toilet Troubleshooter
 - "Vinegar vs Baking Soda vs Borax": 04 Remedy Chart
 - "5 Things You Should NEVER Pour Down Your Drain": 02 Never-Clog Routine
-- "15 Plumbing Secrets That Save Thousands": 00 Survival Sheet
+- "15 Plumbing Secrets That Save Thousands": 00 Home Plumbing Survival
 
 Show the choice at the top of the output, outside the script: `CHEAT SHEET: 03 Toilet Troubleshooter, because [one line]`.
 

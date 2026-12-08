@@ -1,10 +1,10 @@
 # The 8 cheat sheets: exact contents
 
-These are the free cheat sheets offered in the videos, one printed page each, in the same words as the final PDFs (7 December 2026). A script may only promise what is written here.
+These are the free cheat sheets offered in the videos, one printed page each, in the same words as the final PDFs (7 December 2026). One change since: Sheet 00's title, "Home Plumbing Survival Sheet Cheat Sheet" in the PDF, is "Home Plumbing Survival Cheat Sheet" here (operator, 2026-12-08: "change 00s name"), so the video never says "Sheet Cheat Sheet"; the PDF's title should be changed to match. A script may only promise what is written here.
 
 ---
 
-## Sheet 00: Home Plumbing Survival Sheet Cheat Sheet
+## Sheet 00: Home Plumbing Survival Cheat Sheet
 
 **Use for videos about:** Anything that fits no other sheet: emergencies, shutoffs, burst or frozen pipes, leaks, general 'save money' or 'plumbing secrets' lists. This is the fallback.
 
