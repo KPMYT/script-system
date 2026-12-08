@@ -1,0 +1,10 @@
+INFO the opening: 124 words before item one, about 44 seconds (the first real step by about 45)
+INFO the count in the opening: "five mistakes"
+INFO dollar figures in the opening: 1 (one at most, often none)
+INFO cheat-sheet CTA: 41 words, about 14 seconds, from 56% to 58% of the script (judge beat 3 by eye: on the sheet, not already covered, no promise beyond it): "That's the ring gone. Next time your toilet acts up, you can start with my Toilet Troubleshooter Cheat Sheet. It's got the food coloring test for a leaking flapper. It's free to download, and it's the top link in the description."
+INFO subscribe line at 41%: "If you'd like more fixes like this one, consider subscribing."
+INFO the outro starts at 97% (74 words); the last numbered tip starts at 72%
+INFO call (danger): "Stop running water everywhere in the house and call."
+INFO the first sentence (does it make the point?): "A cup of hydrogen peroxide in the toilet bowl is supposed to lift that ring overnight, and for a lot of you it did nothing at all." | title words in it: hydrogen, peroxide
+INFO 2680 words, about 15.8 minutes at 170 words a minute
+RESULT: PASS

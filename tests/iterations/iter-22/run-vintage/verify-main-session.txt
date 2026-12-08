@@ -1,0 +1,12 @@
+VERIFY: tests/iterations/iter-22/run-vintage/output.md
+  no AUDIT EVIDENCE block found
+  curly quotes in the script: 0
+  spoken words: 3293 (about 22.0 minutes at 150; minimum 8)
+  ITEMS: 8 | item one at word 172 (about 69 seconds at 150)
+  item words: 1 = 409, 2 = 514, 3 = 383, 4 = 368, 5 = 293, 6 = 369, 7 = 333, 8 = 452 (the last runs to the end of the script)
+  no 'I' line: 7 | no 'but': 5, 6, 7 | no sentence of 6 words or fewer: none
+  SENTENCES: 235 | mean 14.0 words | 6 or fewer 15.7% | over 25: 17 | longest 32 | over 35: 0
+  quoted script lines in the evidence: 0 | not found in the script: 0
+
+DISCREPANCIES (1)
+  no AUDIT EVIDENCE block

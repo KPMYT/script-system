@@ -1,0 +1,10 @@
+INFO the opening: 145 words before item one, about 48 seconds (the first real step by about 45)
+INFO the count in the opening: "nine things"
+INFO dollar figures in the opening: 0 (one at most, often none)
+INFO cheat-sheet CTA: 46 words, about 15 seconds, from 70% to 71% of the script (judge beat 3 by eye: on the sheet, not already covered, no promise beyond it): "That is the stopper free. Next time a sink drains slow anyway, start with my Unclog Any Drain Cheat Sheet. It lists what to try, in order, right down to the trap. It is free to download, and it is the top link in the description."
+INFO the CTA runs about 15 seconds: over 15, under the 17-second limit
+INFO subscribe line at 49%: "If this has already saved you one visit, subscribing is the best way to keep these coming."
+INFO the outro starts at 98% (49 words); the last numbered tip starts at 90%
+INFO the first sentence (does it make the point?): "The stopper in your bathroom sink is not stuck because it is old." | title words in it: sink, stopper, stuck
+INFO 3182 words, about 17.6 minutes at 181 words a minute
+RESULT: PASS

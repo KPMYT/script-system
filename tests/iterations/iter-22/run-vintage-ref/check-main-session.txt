@@ -1,0 +1,10 @@
+INFO the opening: 142 words before item one, about 45 seconds (the first real step by about 45)
+INFO the count in the opening: "seven things"
+INFO dollar figures in the opening: 1 (one at most, often none)
+INFO cheat-sheet CTA: 49 words, about 15 seconds, from 31% to 33% of the script (judge beat 3 by eye: on the sheet, not already covered, no promise beyond it): "That sink smells like a sink again. Next time a drain acts up, you can start with my Never-Clog Routine Cheat Sheet. It lists what never goes down the kitchen sink, disposal or not, eggshells included. It's free to download, and it's the top link in the description."
+INFO the CTA runs about 15 seconds: over 15, under the 17-second limit
+INFO subscribe line at 48%: "If this has already saved you a toilet, or just a bottle of bleach, please consider subscribing."
+INFO the outro starts at 97% (60 words); the last numbered tip starts at 86%
+INFO the first sentence (does it make the point?): "That brown bottle of hydrogen peroxide in your medicine cabinet can handle most of the smells and slime in your drains, and most folks only ever pour it on a sc" | title words in it: hydrogen, peroxide
+INFO 2714 words, about 14.3 minutes at 190 words a minute
+RESULT: PASS

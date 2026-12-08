@@ -1,0 +1,10 @@
+INFO the opening: 141 words before item one, about 47 seconds (the first real step by about 45)
+INFO the count in the opening: "three cheap powders"
+INFO dollar figures in the opening: 1 (one at most, often none)
+INFO cheat-sheet CTA: 46 words, about 15 seconds, from 63% to 64% of the script (judge beat 3 by eye: on the sheet, not already covered, no promise beyond it): "That is the scale gone. When it creeps back, start with my Limescale and Hard Water Cheat Sheet. It shows the cheap test for hard water, and the number to look for. It is free to download, and it is the top link in the description."
+INFO the CTA runs about 15 seconds: over 15, under the 17-second limit
+INFO subscribe line at 52%: "If you would like more fixes like this one, please consider subscribing."
+INFO the outro starts at 98% (47 words); the last numbered tip starts at 82%
+INFO the first sentence (does it make the point?): "The ring in your toilet comes back a week after every scrub, and three cheap powders from the grocery store will save you hours of that scrubbing." | title words in it: hours, powders, save, scrubbing, will
+INFO 3039 words, about 16.8 minutes at 181 words a minute
+RESULT: PASS

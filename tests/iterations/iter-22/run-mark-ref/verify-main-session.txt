@@ -1,0 +1,12 @@
+VERIFY: tests/iterations/iter-22/run-mark-ref/output.md
+  no AUDIT EVIDENCE block found
+  curly quotes in the script: 0
+  spoken words: 2673 (about 17.8 minutes at 150; minimum 8)
+  ITEMS: 10 | item one at word 163 (about 65 seconds at 150)
+  item words: 1 = 243, 2 = 244, 3 = 149, 4 = 226, 5 = 214, 6 = 231, 7 = 173, 8 = 318, 9 = 205, 10 = 507 (the last runs to the end of the script)
+  no 'I' line: 1, 2, 3, 4, 5, 6, 7, 8, 9 | no 'but': 3, 6, 7, 8, 9, 10 | no sentence of 6 words or fewer: none
+  SENTENCES: 201 | mean 13.3 words | 6 or fewer 17.4% | over 25: 14 | longest 36 | over 35: 1
+  quoted script lines in the evidence: 0 | not found in the script: 0
+
+DISCREPANCIES (1)
+  no AUDIT EVIDENCE block

@@ -1,0 +1,12 @@
+VERIFY: tests/iterations/iter-22/run-werner/output.md
+  no AUDIT EVIDENCE block found
+  curly quotes in the script: 0
+  spoken words: 3305 (about 22.0 minutes at 150; minimum 8)
+  ITEMS: 9 | item one at word 187 (about 75 seconds at 150)
+  item words: 1 = 308, 2 = 219, 3 = 303, 4 = 227, 5 = 387, 6 = 639, 7 = 320, 8 = 266, 9 = 403 (the last runs to the end of the script)
+  no 'I' line: 1, 2, 3, 4, 6, 7, 8 | no 'but': 1, 7, 9 | no sentence of 6 words or fewer: none
+  SENTENCES: 283 | mean 11.7 words | 6 or fewer 27.9% | over 25: 13 | longest 43 | over 35: 2
+  quoted script lines in the evidence: 0 | not found in the script: 0
+
+DISCREPANCIES (1)
+  no AUDIT EVIDENCE block

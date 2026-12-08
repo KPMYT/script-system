@@ -1,0 +1,72 @@
+TEST (iter-22)
+CHEAT SHEET: 07 Water Heater Yearly Care, because the video is a water heater flush, and the sheet carries the yearly jobs that go with it
+SCRIPT TYPE: Classic
+
+Your water heater is sitting on a layer of sediment right now, and every year it stays there, you pay more to heat your water and get less hot water out. If you have ever heard the tank pop and rumble while it heats, that is the sound of it. There is a drain valve near the bottom of that tank, built for exactly this job. Almost nobody is shown how to use it the day the tank goes in. So most people leave it alone, afraid of opening something they cannot close again. When did anyone last open the drain valve on your tank? There are ten steps I am going to walk you through, and the tenth is the one that rescues the job when the water will not come out at all.
+
+Step one. Read the label before you touch anything. It tells you whether the tank runs on gas or electric, and how many gallons it holds. The serial number usually carries the month and year the tank was built, and the maker can decode it for you if it looks like nonsense. Why does the age matter? Because a tank lasts about 8 to 12 years. If yours is inside that window, the flush is still worth doing, but it is care, not a cure, and it is time to start planning for the next one. If the label says tankless, this is not your job. A tankless heater gets descaled once a year with a small pump and vinegar or the maker's descaler, not flushed like a tank.
+
+Here is the honest part. Some plumbers will not flush an older tank that has never been flushed, because the crust on the bottom may be sealing a weak spot. My view is plain. A tank that only holds because of its own dirt is already failing. You would rather learn that on a Saturday with a hose in your hand than from water spreading across the floor while you are away. And if the tank body itself ever leaks, there is no repair for that. It gets replaced, and with a plumber that usually runs $1,000 to $2,000. So read the label, know what you have, and go in with your eyes open.
+
+Step two. Turn off the heat, and let the water cool. On an electric tank, switch off its breaker at the panel. Turning the thermostat down is not the same thing. The breaker is the only off that counts here. On a gas tank, turn the control knob to Pilot or Vacation. All the way off works too, but then the pilot has to be relit later, so if you have never lit one, Vacation is the easier choice. Why bother? You do not want the burner firing under a tank you are about to empty. And an electric element that switches on with no water around it burns itself out.
+
+If you ever smell gas near the heater, or anywhere in the house, stop right there. Get everyone out, and do not touch a light switch, light anything, or start the car. From well away, call 911 and the gas company, and stay out until they tell you it is safe.
+
+Now the cooling, because the water in that tank can burn you badly. At 140 degrees, the Consumer Product Safety Commission says about six seconds can give an adult a third-degree burn. So with the heat off, either give the tank a few hours, or open a hot tap in the tub and let it run for a while. Cold water flows in as the hot flows out, and the tank cools from the inside. Then shut that tap off again, firmly.
+
+Step three. Close the cold water valve. It sits on the cold pipe that feeds the top of the tank, usually within easy reach above it. If it has a lever, give it a quarter turn, so the lever sits across the pipe. That is closed. If it has a round handle, it is an older gate valve, and it turns clockwise to close. Be gentle with it. Old valves that have sat open for years can seize, and a seized valve does not forgive a hard shove. If it will not turn with steady hand pressure, do not force it. Close the main shutoff for the house instead. It is usually where the water line comes into the house, often on the wall facing the street, and with it closed the tank is cut off just the same. Either way, nothing new is coming into that tank now.
+
+Step four. Find out whether the drain valve will flow before you hook anything to it. First, make sure nothing in the house is using hot water. No dishwasher, no washing machine, no shower. With the cold valve shut and every hot tap closed, the tank is sealed at the top. Picture a drinking straw with your thumb over the end. The water wants to fall, but it cannot pull air in behind it, so very little comes out.
+
+Lay a towel on the floor under the drain valve. If the valve has a slot in it, turn it with a flat screwdriver. If it has a plastic handle, turn the handle. Open it just a crack. A short spurt of water, then a slowing trickle, is what you want to see. That tells you the valve is not packed solid. Close it again. If almost nothing comes out, close it anyway and carry on. A plugged drain valve is common, and it is not the end of the job.
+
+While you are down there, look at what that valve is made of. A lot of newer tanks come with a plastic drain valve, because plastic is cheaper to make. Brass holds up better. A plastic valve can crack if you lean on it, so turn it gently, every time, all the way through this job.
+
+Step five. Screw a garden hose onto the drain valve. The end of that valve has the same thread as your outside faucet, so any garden hose fits it. Check that the hose has its rubber washer in the coupling, or it will drip on your floor the whole time. Run the other end to a floor drain, or outside to a spot where the water can do no harm. The far end of the hose has to sit lower than the valve. Nothing is pushing this water out but gravity.
+
+Here is a trick worth the minute it takes. Stretch an old white T-shirt over a bucket, and let the hose empty into it. The cloth catches what comes out of the tank. You will see sand, grit, and white and tan flakes, the calcium and other minerals your water carried in over the years. On a gas tank, that layer sits between the flame and the water like a blanket, so the burner runs longer to heat the same tank. On an electric tank, it builds up on the elements as well. For the first time, you get to see what you have been paying to heat.
+
+If this is the kind of plain help you want more of, please consider subscribing.
+
+Step six. Open a hot tap in the house. The one closest to the tank is fine. That lets air in at the top, so the water can leave at the bottom. Then go back and open the drain valve all the way. The thumb is off the straw now. Water starts moving down the hose, and the first of it is usually the ugliest. Cloudy, rusty, with grit in it. That is the point of doing this.
+
+Let the tank empty. How long that takes depends on the size of the tank and how much sediment is narrowing the valve. Stay close while it drains. Check the end of the hose now and then, and check the floor under the valve for drips. A full drain is slow, and slow is normal. If the hose suddenly goes quiet before the tank is empty, a flake has most likely lodged in the valve. Close it, and the last two steps deal with exactly that.
+
+Watch the color as it drains, too. Some rust in the first rush is only sediment. Water that stays rusty long after the grit has cleared is worth noting. Rusty hot water can mean the anode rod is used up, or that the tank itself has started to rust. That is the metal rod hanging inside the tank that corrodes on purpose, so the tank does not.
+
+Step seven. With the tank empty and the drain valve still open, open the cold water valve again. This is what does the real cleaning. Fresh water rushes in at the top and straight out through the bottom, and it stirs up the sediment that a plain drain leaves sitting on the floor of the tank. You should hear it, a steady rush of water through the tank. That sound tells you it is moving.
+
+Then walk out to the end of the hose and look at the cloth. Are you still catching flakes? Let it run. Most tanks give up the bulk of it in five or ten minutes. If the cloth keeps filling, keep going. There is no prize for stopping early. When the water at the hose runs clear and the cloth stops catching grit, the dirty part is done. And if what you caught looks like a cup of wet sand, you know your water is hard, and this job belongs on your calendar every year from now on.
+
+Step eight. Put it back together in the right order, because the order is what protects the tank. Close the drain valve. Leave that hot tap open. The cold valve is still open, so the tank begins to fill, and the air trapped inside has to go somewhere. It comes out of that hot tap, coughing and spitting at first. When the tap runs a smooth, steady stream with no air in it, the tank is full. Now close the tap. If another tap in the house spits a little air the first time you use it, that is only the last of the air working its way out.
+
+Only then do you turn the heat back on. Flip the breaker back on, or turn the gas control back to where it was. While your hand is on that dial, the same safety commission recommends 120 degrees for a home water heater. Never switch an electric heater on with an empty tank. The element burns out, and a free job turns into a repair, often $150 to $300 with a plumber.
+
+Unscrew the hose and watch the drain valve for a minute. A slow drip there usually means it is not closed all the way, or a bit of grit is sitting in its seat. Open it a little and close it again to clear the grit, then close it snug, not hard. Look again an hour later, once the tank is hot. Done this way, the whole job costs you a garden hose and part of a Saturday. A plumber will usually charge a hundred or two to do the same thing.
+
+That tank is flushed and heating again. Next year, you can start with my Water Heater Yearly Care Cheat Sheet. It has the relief valve test that goes with this flush. It is free to download, and it is the top link in the description.
+
+Step nine. Now, the drain valve that gave you a trickle, or nothing. The opening is almost always packed with sediment. The drain valve sits at the lowest point inside the tank, so that is where the heaviest of it settles. Close the drain valve and unscrew the hose. Make sure the cold valve is shut and every hot tap is closed again, so the tank is sealed at the top. That seal is what keeps this next part from turning into a flood.
+
+Straighten a wire coat hanger, and put on a pair of gloves, because what comes out of that valve is dirty. Keep your towel under the valve, and hold a rag in your other hand. Open the drain valve, then feed the wire up through it and into the tank. Work it around gently. You are breaking up the plug, not stabbing at the tank. Often that alone gets it flowing. If water starts to come faster than you like, hold the rag over the opening and close the valve. Then put the hose back on and go back to step six. If the wire will not get through, or the water still only trickles, the valve itself is the problem.
+
+Step ten. Replace the drain valve with a better one. Most factory drain valves have an opening of only about three-eighths of an inch. That narrow throat is why they clog, and why they drain so slowly. A full-port ball valve opens the whole width of the pipe, so water and sediment pour out instead of dribbling. You need two parts. A three-quarter inch brass nipple, about three or four inches long. And a three-quarter inch full-port ball valve, with a female thread on one end and a garden hose thread on the other.
+
+Buy these before you start, not halfway through with an open hole in the bottom of your tank. Put them together at the bench first. Wrap the threads on both ends of the nipple with white thread tape, three to five turns, clockwise as you face the end. Then a thin coat of pipe dope over the tape. Screw the valve onto one end, snug, and keep the handle closed.
+
+Now get ready, because this is the one step where water comes out of an open hole. The tank has cooled, as in step two. The cold valve is shut, every hot tap is closed, and a bucket and towels sit under the valve. Unscrew the old valve counterclockwise. A plastic one can be stiff. Use a wrench on its flats and steady pressure. If it will not move, do not force it, because snapping it off inside the tank is a far bigger job. Some water will come out as it comes free, so have the rag ready to cover the hole.
+
+If the sediment in there is packed, this is your best chance with the wire, through the full width of the opening. Then thread your new valve in, snug it up, and check every joint for drips. Now go back to step six. Hose on, the hot tap open, the new valve open, and notice how much faster it runs. Then flush with the cold, refill, and turn the heat on last. From now on, every flush is a short and easy job. Between the yearly flushes, the Department of Energy also suggests draining about a quart from the tank every three months. With that new valve, it takes a minute.
+
+Tonight, take a flashlight down to your water heater and look at its drain valve. Brass or plastic, slot or handle, you will know how this job is going to go before you ever start it.
+
+So tell me in the comments, is the drain valve on your tank brass or plastic? I read every one.
+
+CHECK: RESULT: PASS | words 2581 | about 14 minutes
+
+DESCRIPTION (first two lines):
+FREE Water Heater Yearly Care Cheat Sheet: [link]
+The yearly jobs for a tank or tankless heater on one page: the flush, the relief valve test and the warning signs to watch for.
+
+PINNED COMMENT:
+If you are flushing your water heater this weekend, grab my free Water Heater Yearly Care Cheat Sheet, link at the top of the description.

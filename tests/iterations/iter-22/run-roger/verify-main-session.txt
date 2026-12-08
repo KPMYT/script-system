@@ -1,0 +1,12 @@
+VERIFY: tests/iterations/iter-22/run-roger/output.md
+  no AUDIT EVIDENCE block found
+  curly quotes in the script: 0
+  spoken words: 2795 (about 18.6 minutes at 150; minimum 8)
+  ITEMS: 5 | item one at word 162 (about 65 seconds at 150)
+  item words: 1 = 549, 2 = 445, 3 = 438, 4 = 392, 5 = 809 (the last runs to the end of the script)
+  no 'I' line: 2, 3, 4 | no 'but': 4 | no sentence of 6 words or fewer: none
+  SENTENCES: 231 | mean 12.1 words | 6 or fewer 22.9% | over 25: 9 | longest 40 | over 35: 2
+  quoted script lines in the evidence: 0 | not found in the script: 0
+
+DISCREPANCIES (1)
+  no AUDIT EVIDENCE block

@@ -1,0 +1,10 @@
+INFO the opening: 141 words before item one, about 45 seconds (the first real step by about 45)
+INFO the count in the opening: "eight things"
+INFO dollar figures in the opening: 1 (one at most, often none)
+INFO cheat-sheet CTA: 47 words, about 15 seconds, from 31% to 33% of the script (judge beat 3 by eye: on the sheet, not already covered, no promise beyond it): "That jug can stay on the shelf. Next time a drain slows, start with my Never-Clog Routine Cheat Sheet. It lays out the whole routine, daily to yearly, down to cleaning the sink stoppers. It's free to download, and it's the top link in the description."
+INFO subscribe line at 56%: "If this has already saved you a service call, subscribing is the best way to keep these coming."
+INFO the outro starts at 98% (45 words); the last numbered tip starts at 88%
+INFO call (danger): "Stop running water right away and call a plumber."
+INFO the first sentence (does it make the point?): "Some of the worst things that go down your drains go down in an ordinary week, and nobody in the house thinks twice about them." | title words in it: down, drains, things
+INFO 3204 words, about 16.9 minutes at 190 words a minute
+RESULT: PASS
