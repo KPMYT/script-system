@@ -3,7 +3,7 @@ name: "scarlett-starling-persona"
 description: "The one-page writing brief for Scarlett Starling: who she is, the hook, the feeling, the flow, the hard rules, the book and the ending, plus the book's index. Read by the script-writer skill (with the style-scripts pack) when a Scarlett script is written (START). Not used on its own."
 ---
 
-**Version:** 2026-12-08 (library commit b3e3b39) (P23: no early answers, no one-template tips, the turns). Before that, 2026-11-06 DRAFT (P21, the simple way: the iter-08 and iter-10 one-page winner with iter-10's fixes; the hook and the feelings from the operator's 2026-10-31 decisions, as guidance with no counts; persona facts of 2026-10-31)
+**Version:** 2026-12-08 (library commit 2fa14ae) (P23: no early answers, no one-template tips, the turns). Before that, 2026-11-06 DRAFT (P21, the simple way: the iter-08 and iter-10 one-page winner with iter-10's fixes; the hook and the feelings from the operator's 2026-10-31 decisions, as guidance with no counts; persona facts of 2026-10-31)
 
 # Scarlett Starling: the one-page brief
 

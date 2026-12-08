@@ -3,7 +3,7 @@ name: "mark-silverbridge-persona"
 description: "The one-page writing brief for Mark Silverbridge: who he is, the opening, the feeling, the flow, the hard rules, the cheat-sheet CTA, the subscribe line and the ending, plus the book's index (not pitched in video). Read by the script-writer skill (with the plumbing-scripts pack) when a Mark Silverbridge script is written (START). Not used on its own."
 ---
 
-**Version:** 2026-12-08 (library commit b3e3b39) (P24: one free cheat-sheet CTA replaces the book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro). Before that, 2026-11-15 (P22: hook loops, the count, no plumber in the opening, a call only for real danger, the short general book line, the quick comment ask, 14 minutes and up). Before that, 2026-11-06 DRAFT (P21, the simple way: Roger's iter-09 one-page winner applied to Mark, with iter-09's fixes and the 2026-11-05 upload audit's findings; the opening, the villain and the safety rules from the operator's plumbing decisions of 2026-10-21 to 2026-10-29, as guidance with no counts; persona facts of 2026-10-29)
+**Version:** 2026-12-08 (library commit 2fa14ae) (P24: one free cheat-sheet CTA replaces the book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro). Before that, 2026-11-15 (P22: hook loops, the count, no plumber in the opening, a call only for real danger, the short general book line, the quick comment ask, 14 minutes and up). Before that, 2026-11-06 DRAFT (P21, the simple way: Roger's iter-09 one-page winner applied to Mark, with iter-09's fixes and the 2026-11-05 upload audit's findings; the opening, the villain and the safety rules from the operator's plumbing decisions of 2026-10-21 to 2026-10-29, as guidance with no counts; persona facts of 2026-10-29)
 
 # Mark Silverbridge: the one-page brief
 
@@ -68,7 +68,7 @@ Every title carries one thing they want and one thing they fear. Name both early
 4. **Safety** (the brief wins where it says otherwise), one short line inside its item, with the reason:
    - hot tap water, never boiling, for drains and plastic pipe; washing soda dissolved first
    - one cleaner at a time: never bleach with ammonia, vinegar or any acid; never peroxide with vinegar; borax is not boric acid
-   - the chemical check comes before any plunger or snake: a drain with chemical cleaner in it gets nothing added, plunging included
+   - the chemical check comes before any plunger, snake or taking the drain apart: a drain with chemical cleaner in it is never plunged, snaked or opened (no trap, pivot nut or cleanout off), and gets nothing added. **This one holds whatever the brief or the reference says** (operator, 2026-12-08: "yes agreed")
    - before any water-heater job, the power or the gas goes off
    - **A call only for real danger,** said once, inside its step, with its trigger:
      - a gas leak: every step (everyone out, no switches, flames or car, 911 and the gas company from well away, back in only when they say)
@@ -85,7 +85,7 @@ Read it aloud once, run the checking program (the plumbing pack says how), then 
 - the point first, the count, one reason to stay that the last tip pays, and the first tip by about 45 seconds
 - nothing the title holds back named before its reveal, and the next loop opened right after it
 - no plumber in the opening, and a call only for gas, live wiring or the main line
-- the chemical check before the plunger, and the main-line test first when nothing goes down
+- the chemical check before the plunger or opening the drain (never with cleaner in it), and the main-line test first when nothing goes down
 - the cheat sheet: once, the four beats, the closing line word for word, after the main value; the subscribe line once, in the middle, never next to it
 - the ending: the last tip to about 95%, tonight's one thing, the quick comment ask, "I read every one."
 - the payback arithmetic; no contractions; the "never" list, and no echo of the model

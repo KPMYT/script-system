@@ -1,6 +1,6 @@
 # Installing the skills
 
-**Version:** 2026-12-08 (library commit b3e3b39)
+**Version:** 2026-12-08 (library commit 2fa14ae)
 
 **P24 and P25 (2026-12-08, plumbing):** each plumbing video now carries one free cheat sheet instead of the book, a subscribe line in the middle and a short outro; a reference transcript (TOPIC or FORMAT) can be pasted at START. Upload `plumbing-scripts`, the four plumbing persona skills, `plumbing-ideation` and `script-writer` together (the account's `script-writer` is from 2026-10-29 and doesn't hand plumbing to the pack's own steps).
 

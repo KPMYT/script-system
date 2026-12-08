@@ -46,6 +46,10 @@ SUB_START, SUB_END = 0.40, 0.60  # the subscribe line, roughly in the middle
 SUB_GAP_MINUTES = 1            # never next to the cheat sheet: a numbered tip, or about a minute of speech, between them
 END_RECAP = (r"\bput (?:the|all|those|these) (?:\w+ )?(?:together|side by side)\b|\bthink (?:back )?(?:about|to) where (?:this|we|it|all this) started\b"
              r"|\b(?:let'?s|let me|we'?ll) (?:go|run|walk) back (?:over|through)\b|\bmatch the (?:fix|cure|cleaner|powder|tool) to the (?:problem|job|stain)\b|\bso there (?:it is|you have it)\b")
+OPEN_DRAIN = (r"\b(?:nut|trap|cleanout) (?:comes|come) off\b|\b(?:take|takes|taking|pull|pulls|pulling|get|getting) (?:the |that )?(?:trap|pivot nut|nut|cleanout cap|cleanout|u-bend) (?:off|out|apart)\b"
+              r"|\b(?:remove|removing|unscrew|unscrewing|loosen|loosening|open|opening) (?:the |that )?(?:trap|pivot nut|slip nut|cleanout|u-bend)\b|\btake (?:the )?drain apart\b")
+NEVER_OPEN = (r"\b(?:never|don'?t|do not|not)\b[^.!?]{0,60}\b(?:open|take|remove|unscrew|loosen|pull)\w*\b[^.!?]{0,40}\b(?:trap|nut|drain|pipe|cleanout)"
+              r"|\b(?:never|don'?t|do not)\b[^.!?]{0,30}\b(?:plunge|snake),? (?:or )?(?:open|take)")
 OUTRO_MAX = 0.08               # the last tip runs to about 95%; the outro after it stays short
 WERNER_START = "===START CTA(Cheat Sheet)==="
 
@@ -639,6 +643,15 @@ def main():
             fail("safety", "chemical cleaner and a plunger or snake in the same script, with no line saying never to plunge or add anything to a drain with chemical cleaner in it")
         elif later and wf.start() > later[0].start():
             fail("safety", f"the chemical-cleaner check comes after the first plunger or snake step; it goes before: \"{sentence_with(flat, later[0].start())}\"")
+    # P24 follow-up (operator, 2026-12-08, "yes agreed"; iter-22 Werner: "Gloves on and goggles on before the nut comes off"):
+    # a drain with chemical cleaner in it is never opened, whatever the brief or the reference says
+    opens = list(re.finditer(OPEN_DRAIN, spoken, re.I))
+    if opens and chem:
+        if not re.search(NEVER_OPEN, spoken, re.I):
+            fail("safety", f"chemical cleaner and taking the drain apart in the same script, with no line saying never to open a trap or drain with chemical cleaner in it: \"{sentence_with(spoken, opens[0].start())}\"")
+        for s_ in sents:
+            if re.search(OPEN_DRAIN, s_, re.I) and re.search(r"\b(?:chemical|caustic|lye|drain cleaner)", s_, re.I) and not re.search(r"\b(?:never|don'?t|do not|not|no)\b", s_, re.I):
+                fail("safety", f"a drain opened with chemical cleaner in it (never, whatever the brief says): \"{s_[:160]}\"")
     backup = [s_ for s_ in sents if re.search(r"\bmain(?: sewer)? line\b|\bthe main\b", s_, re.I) and re.search(r"\bback(?:s|ing|ed)? up\b|\bcom(?:e|es|ing) up\b|\btwo (?:or more )?(?:drains|fixtures)\b|\bmore than one drain\b", s_, re.I)]
     if backup:
         if not re.search(r"\bstop (?:running|using|sending) (?:any )?(?:the )?water\b|\bstop (?:every|all) (?:the )?(?:taps?|faucets?|flush\w*)\b|\b(?:don'?t|do not) (?:run|use|flush)\b[^.!?]{0,30}\b(?:water|tap|toilet|anything)\b|\bno more water\b|\bstop (?:the )?water\b|\bstop running\b|\bstop using\b", spoken, re.I):
