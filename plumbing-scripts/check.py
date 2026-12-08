@@ -31,6 +31,7 @@ import sys
 
 MAX_SENTENCE = 35
 COPY_RUN = 8                    # words in a row shared with a model
+CLOSE_RUN, CLOSE_WARN = 5, 6    # P25: runs of 5 of a reference's words; at 6 or more, a NOTE to rewrite in our own words
 MIN_MINUTES = 14               # P22, 2026-11-15: 14 minutes is the floor, never the target
 SWEET_MAX_MINUTES = 25
 
@@ -43,6 +44,8 @@ CTA_SECONDS_FAIL = 17          # about 15 seconds or less (operator: "thats fine
 CTA_SECONDS_NOTE = 15
 SUB_START, SUB_END = 0.40, 0.60  # the subscribe line, roughly in the middle
 SUB_GAP_MINUTES = 1            # never next to the cheat sheet: a numbered tip, or about a minute of speech, between them
+END_RECAP = (r"\bput (?:the|all|those|these) (?:\w+ )?(?:together|side by side)\b|\bthink (?:back )?(?:about|to) where (?:this|we|it|all this) started\b"
+             r"|\b(?:let'?s|let me|we'?ll) (?:go|run|walk) back (?:over|through)\b|\bmatch the (?:fix|cure|cleaner|powder|tool) to the (?:problem|job|stain)\b|\bso there (?:it is|you have it)\b")
 OUTRO_MAX = 0.08               # the last tip runs to about 95%; the outro after it stays short
 WERNER_START = "===START CTA(Cheat Sheet)==="
 
@@ -426,7 +429,9 @@ def main():
     s_end = s_start[1:] + [acc]
     n = acc or n
     sent_at = lambda w: max([i for i, st in enumerate(s_start) if st <= w] or [0])
-    posts = [len(flat_words[:m.start()].split()) for m in re.finditer(r"\b(?:number|step|level) (?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|\d+)\b", flat_words)]
+    # a numbered tip starts a sentence ("Number three is...", "Step six."); "go back to step six" inside a step is not a new tip (iter-22)
+    POST = r"^\W*(?:(?:and|so|now|then|okay),?\s+)?(?:number|step|level) (?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|\d+)\b"
+    posts = [s_start[i] for i, s_ in enumerate(sents) if re.match(POST, s_, re.I)]
     pct = lambda w: 100 * w // max(n, 1)
 
     def find_seq(seq):
@@ -541,6 +546,10 @@ def main():
     infos.append(f"INFO the outro starts at {pct(out0)}% ({n - out0} words)" + (f"; the last numbered tip starts at {pct(posts[-1])}%" if posts else ""))
     if n and (n - out0) / n > OUTRO_MAX:
         fail("outro", f"the outro after the last tip runs {100 * (n - out0) // n}% of the script ({n - out0} words); the last tip runs to about 95%, then a short outro")
+    # a recap near the end (iter-22: "So match the fix to the problem.", "Put the three together...", "Think about where this started.")
+    for i, s_ in enumerate(sents):
+        if s_start[i] >= 0.85 * n and re.search(END_RECAP, s_, re.I):
+            fail("recap", f"a run-back over the tips near the end (no recap: the last tip runs to about 95%, then the short outro): \"{s_[:140]}\"")
 
     # the description and the pinned comment, when the whole output was given
     if hm and sheet_name and re.search(r"^\s*SCRIPT TYPE:", full, re.M):
@@ -740,6 +749,26 @@ def main():
         for phrase in sig:
             if " ".join(norm_words(phrase)) in norm_spoken:
                 fail("model's phrase", f"{fn}'s signature phrase: \"{phrase}\"")
+
+    # P25 (iter-22): a reference is followed in our own words, not their sentences reworded. Runs of five of their words
+    # in a row are counted; many of them means the script is walking their sentences. A warning to act on, not a fail.
+    for fn, body in refs:
+        rg = norm_words(body)
+        five = {tuple(rg[j:j + CLOSE_RUN]) for j in range(len(rg) - CLOSE_RUN + 1)}
+        hit = [j for j in range(len(words) - CLOSE_RUN + 1) if tuple(words[j:j + CLOSE_RUN]) in five and tuple(words[j:j + CLOSE_RUN]) not in allow]
+        spans, last_j = [], -10
+        for j in hit:
+            if j > last_j + 1:
+                spans.append([j, j])
+            else:
+                spans[-1][1] = j
+            last_j = j
+        if len(spans) >= CLOSE_WARN:
+            infos.append(f"NOTE close to {fn}: {len(spans)} runs of {CLOSE_RUN} or more of its words "
+                         f"(at {CLOSE_WARN} or more the script is following their sentences; rewrite these in the channel's own words): "
+                         + "; ".join('"' + " ".join(words[a:b + CLOSE_RUN]) + '"' for a, b in spans))
+        else:
+            infos.append(f"INFO {fn}: {len(spans)} runs of {CLOSE_RUN} of its words (under {CLOSE_WARN}: in our own words)")
 
     # 12. For reading only.
     first = sents[0] if sents else ""

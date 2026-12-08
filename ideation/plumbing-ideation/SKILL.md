@@ -54,7 +54,7 @@ Channels 1–3: **faceless** (persona lives in voiceover) / **browse** / **veter
    - `REFERENCE: none`: the brief carries everything.
 
    With a TOPIC reference the brief is optional. **Only when our title twists theirs** (we take their process but add to it or change it, not often) does the brief carry the changes, and only the changes, under two labels: `ADD:` (what we add and where) and `CHANGE:` (what we do differently from them). Everything not listed follows the reference. Never write ADD or CHANGE for a straight re-make.
-11. **The cheat sheets** (operator, 2026-12-08, P24). Videos no longer pitch a book: each script carries one free cheat sheet, and the script-writer picks it from the title and brief. Briefs **never name a sheet and never name a book match.** A brief never asks the script to say something a cheat sheet contradicts (read `plumbing-scripts` `references/cheat-sheets.md`; for example, Sheet 02 says hydrogen peroxide won't dissolve hair or grease clogs). Where a title would need that, change the angle.
+11. **The cheat sheets** (operator, 2026-12-08, P24). Videos no longer pitch a book: each script carries one free cheat sheet, and the script-writer picks it from the title and brief. Briefs **never name a sheet and never name a book match.** The brief and the reference always win over a sheet (operator, 2026-12-08: "the brief / comeptitors transcript always wins"): the script follows them where a sheet differs, so a brief never needs to bend to a sheet.
 
 ## 4. Niche deltas to the core method
 

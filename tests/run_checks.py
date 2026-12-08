@@ -1136,6 +1136,36 @@ idea=open(f"{ROOT}/ideation/plumbing-ideation/SKILL.md").read()
 check("107. P24/P25: plumbing-ideation carries rule 10 (REFERENCE: TOPIC (process) / TOPIC (list) / FORMAT / none; ADD and CHANGE only for a twist) and rule 11 (no sheet named in a brief)",
       all(t in idea for t in ("REFERENCE: TOPIC (process)","REFERENCE: TOPIC (list)","REFERENCE: FORMAT","REFERENCE: none","`ADD:`","`CHANGE:`","never name a sheet")), "")
 
+# 108. iter-22 fixes to check.py: a recap near the end fails ("So match the fix to the problem.", "Put the three together",
+#      "Think about where this started."); "put the two together" in the middle passes; "go back to step six" inside a step is not a new tip
+bad108=[]
+for c,line in (("roger","So match the fix to the problem."),("mark","Put the three together, and the whole bathroom is done for twenty dollars."),("werner","Think about where this started.")):
+    P,ci,tail=fx24(c); Q=P[:]; Q.insert(len(Q)-1,line); rc,o=run24(c,Q,tail)
+    if rc!=1 or "FAIL recap: a run-back over the tips near the end" not in o: bad108.append(c)
+P,ci,tail=fx24("vintage"); Q=P[:]; Q.insert(ci+2,"Put the two together and you have built a plug."); mid108=run24("vintage",Q,tail)
+P,ci,tail=fx24("roger"); Q=P[:]; Q.insert(len(Q)-1,"If the water still sits there, go back to step two and do it again."); st108=run24("roger",Q,tail)
+check("108. iter-22: a recap near the end fails (three phrasings); 'put the two together' mid-script passes; 'go back to step two' near the end is not read as a new tip",
+      not bad108 and mid108[0]==0 and st108[0]==0 and "the last numbered tip starts at 9" not in st108[1], f"recap not failing: {bad108} | "+mid108[1][-300:]+st108[1][-300:])
+
+# 109. P25, iter-22: a script that walks a reference's sentences gets a NOTE (six or more runs of five of its words); its own words get an INFO
+ref109=os.path.join(tempfile.mkdtemp(),"reference-TEST-109.txt")
+src109=["Pour a cup of the brown bottle into the bowl tonight","Leave the lid down and walk away until the morning",
+        "The ring lifts off the porcelain with one easy swipe","Never mix the bottle with vinegar in the same cup",
+        "Keep the bottle in a dark cabinet under the sink","Write the date you opened it right on the label"]
+open(ref109,"w").write("TEST reference transcript (check 109).\n\n"+". ".join(src109)+".\n")
+P,ci,tail=fx24("roger"); Q=P[:]; Q.insert(4," ".join(x[0].upper()+x[1:]+", friends." for x in src109))
+r109=run24("roger",Q,tail,("--reference",ref109)); r109b=run24("roger",P,tail,("--reference",ref109))
+check("109. P25: six lifted runs of five words from a reference give the NOTE to rewrite them; the example's own words give only an INFO line",
+      "NOTE close to reference-TEST-109.txt: 6 runs" in r109[1] and "NOTE close to" not in r109b[1] and "reference-TEST-109.txt: 0 runs of 5" in r109b[1], r109[1][-500:]+r109b[1][-300:])
+
+# 110. the operator's answer (2026-12-08, "the brief / comeptitors transcript always wins"): the pack no longer stops on a sheet that
+#      differs from the brief or the reference, and says the brief and the reference win; the own-words rule and the transcript how-to are in
+sk110=open(f"{PL}/SKILL.md").read()
+check("110. P24/P25 after iter-22: the brief and the reference win over the sheet (no NOT READY for it); say it in our own words; beats 1 and 2 fresh; how to get a transcript",
+      "**The brief and the reference always win over the sheet**" in sk110 and "would make the script contradict the chosen sheet" not in sk110
+      and "never their sentences reworded in their order" in sk110 and "**Write beats 1 and 2 fresh**" in sk110 and "\"Show transcript\"" in sk110
+      and "always win over a sheet" in open(f"{ROOT}/ideation/plumbing-ideation/SKILL.md").read(), "")
+
 for name,ok,detail in results:
     print(("PASS " if ok else "FAIL ")+name+("" if ok else f"\n      -> {detail[:900]}"))
 print(f"\n{sum(ok for _,ok,_ in results)}/{len(results)} passed")

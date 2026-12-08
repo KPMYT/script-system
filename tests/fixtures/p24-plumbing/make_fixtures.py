@@ -11,7 +11,7 @@ IT = "tests/iterations/iter-19"
 OUT = "tests/fixtures/p24-plumbing"
 W = lambda t: len(re.findall(r"[A-Za-z0-9']+", t))
 CFG = {
-    "roger": dict(rm=r"^My book, One Hundred[^\n]*\n\n?", before="Number three", type="Classic",
+    "roger": dict(rm=r"^My book, One Hundred[^\n]*\n\n?", drop="So match the fix to the problem. ", before="Number three", type="Classic",
         sheet="03 Toilet Troubleshooter", why="the video is about peroxide in the toilet, and the sheet finds any toilet fault from what the toilet is doing",
         cta="That's the ring handled. Next time your toilet acts up, start with my Toilet Troubleshooter Cheat Sheet. It's got a dye test that finds a leaking flapper. It's free to download, and it's the top link in the description.",
         sub="If you're finding this useful so far, please consider subscribing. It helps me bring you more fixes like this one.",
@@ -41,6 +41,9 @@ for c, k in CFG.items():
     s = open(f"{IT}/run-{c}/script.txt").read()
     s, n = re.subn(k["rm"], "", s, flags=re.M | re.S)
     assert n == 1, c
+    if k.get("drop"):   # iter-22: a recap sentence near the end now fails check.py
+        assert s.count(k["drop"]) == 1, c
+        s = s.replace(k["drop"], "")
     lines = s.split("\n")
     if lines[0].startswith("TEST"):
         lines = lines[1:]

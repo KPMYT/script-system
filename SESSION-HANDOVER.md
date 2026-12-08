@@ -2,7 +2,7 @@
 
 The live note passed from one Claude Code chat to the next. A new chat reads `CLAUDE.md`, then this file, then `HANDOFF.md`, `README.md` and `PINNED.md`, and carries on from "Next actions". The outgoing chat rewrites this file before every handover.
 
-**Last updated:** 2026-11-05, session 15, the upload review and the A/B tests (branch `claude/blissful-cori-h1psc4`, merged into `main`). Session 15 is summarised first; session 14 (the style pack) and the earlier sessions follow. **The next chat starts the rebuild of P21:** see "Next actions".
+**Last updated:** 2026-12-08, session 18, the plumbing cheat sheets (P24) and reference transcripts (P25), tested in iter-22 and fixed (branch `claude/vigilant-keller-510jbs`, merged into `main`). Session 18 is summarised first. Sessions 16 and 17 (the P21 rebuild, P22 for plumbing, P23 for style, iter-14 to iter-20) didn't update this file: their decisions are in `HANDOFF.md` §3 and their changes in `CHANGELOG.md`. Older sessions follow below.
 
 ---
 
@@ -59,11 +59,21 @@ Learned in session 5:
 - **Session 12's branch `claude/wonderful-mccarthy-rbuweh` (the style study) is merged into `main` at its handover** (fast-forward: `main` had nothing new). It changed no library file: only `studies/style/`, `drafts/style-study-plan-DRAFT.md`, `HANDOFF.md` §3, `README.md`, `CHANGELOG.md` and this file.
 - **Session 14's branch `claude/youthful-ritchie-zq7e92` (the style pack) is merged into `main` at its handover,** with `main` (session 13, the Werner and Frederick review, branch `claude/loving-planck-iad0s6`) merged in first and both sides kept: `core/script-scanner.py` (session 13's opening keys, homework ban and "Level" signposts together with session 14's title words, channel-intro ban, style tenure words and style signposts), `tests/run_checks.py`, `HANDOFF.md`, `CHANGELOG.md`, `PROPOSALS.md`. Collisions fixed: session 14's checks 73-82 (and 81b) are now **83-92 (91b)** (session 13 holds 73-77); its P18 and P19 are now **P19 and P20** (session 13 holds P18). 96 checks pass.
 - **`dist/` is not rebuilt at this merge.** Session 13 rebuilt and sent nine skills; since then the core changed (session 14: the channel gate in `workflow.md` §1, the scanner's title words, style tenure words and signposts, CTA blocks out of the item counts), so the next `script-writer` build differs from the account. Send it together with `style-scripts` and the two style personas once the style channels are ready, or sooner if the operator wants the channel-gate change on every channel now.
+- **Session 18's branch `claude/vigilant-keller-510jbs` is merged into `main` at its handover** (fast-forward). It was built on session 17's `claude/vigilant-pasteur-no72zf`, which had never reached `main` (the operator's "1 - yes"), so `main` now also holds sessions 16 and 17.
+- **`dist/` is rebuilt at this merge** (session 18): upload `plumbing-scripts`, the four plumbing persona skills, `plumbing-ideation` and `script-writer` together (`dist/INSTALL.md`).
 - Earlier branches are contained in `main`. Leave them.
 
 ---
 
 ## Where things stand
+
+### Session 18 (2026-12-08), in short: the plumbing cheat sheets (P24) and the reference transcript (P25) (branch `claude/vigilant-keller-510jbs`)
+
+- **P24, the four plumbing channels:** no book in any video. One CTA for one free cheat sheet (`plumbing-scripts/references/cheat-sheets.md`, the operator's file, eight sheets), picked by the writer in the operator's priority order, shown as `CHEAT SHEET: NN Name, because ...`; after the main value, four beats, the closing line word for word, about 15 seconds; Werner in `===START CTA(Cheat Sheet)===` markers. A subscribe line in the middle (one or two sentences, never next to the CTA). The last tip runs to about 95%, then a short outro. DESCRIPTION and PINNED COMMENT under the script. `check.py` rewritten for all of it.
+- **P25:** a brief can tag its reference video `TOPIC (process)`, `TOPIC (list)` or `FORMAT`; the VA pastes the transcript at START; `check.py --reference` guards copying. With a TOPIC reference the brief is optional; `ADD:`/`CHANGE:` only for a twist.
+- **The brief and the reference always win over the sheet** (operator, after iter-22). The sheet only decides the CTA.
+- **Tests:** iter-21 (blind sheet pick, 10 of 10 to the operator's answers); iter-22 (six START runs: four iter-19 titles, a TOPIC process and a TOPIC list reference run with a "just write it" refusal; all pass `check.py`; judged 6.9 against iter-19's 6.7 and the published 5.0; reference runs 8.3 and 7.6). Fixes after iter-22: own words with a reference (a NOTE at six runs of five of their words), fresh CTA and subscribe wording, a recap near the end fails, signposts only at a sentence start. The TEST examples are in `tests/fixtures/p24-plumbing/`; 106 checks pass.
+
 
 ### Session 15 (2026-11-05), in short: the upload review, then the A/B tests that led to P21 (branch `claude/blissful-cori-h1psc4`)
 
@@ -245,6 +255,12 @@ The same chat finished the electrical ideation in `KPMYT/niche-research` (17 ini
 
 ## Open questions for the operator
 
+**Plumbing, session 18 (P24 and P25):**
+- P24-1. **Sheet 00's spoken name** reads "Home Plumbing Survival Sheet Cheat Sheet": keep it, or shorten what the video says?
+- P24-2. **Chemical cleaner in the drain** (iter-22, Werner): the brief had the viewer open the pivot nut with cleaner in the drain; Sheet 01 says don't open the trap. Now that the brief wins, should a general safety rule (never plunge, snake or open a trap with cleaner in it) go in the pack, so it holds whatever the brief says?
+- P24-3. **Sheet edge cases:** Mark's powders title took 06 (limescale) by the priority order, though 04 covers all three powders; no sheet's "Use for" line names sink stoppers (Werner took 01).
+- P24-4. **A competitor's wrong facts:** with the brief and the reference winning over the sheets, a false claim in a TOPIC reference (TheCheapFix: peroxide "dissolves hair clogs") is only dropped if a safety rule catches it. Keep it so, or should the writer drop claims a sheet says are false?
+
 **Werner and Frederick (open at the session 13 handover):**
 - ~~W13 Pfusch~~ ("leave for now"); ~~W14 a sibling check~~ ("not your problem"); ~~W15 HVAC~~ (applied, "always model off winners").
 - W16. **Roger the HVAC Guy's words per minute** is still unset (counted at 150). His ElevenLabs voice is Roger the Pipe Guy's, which reads at 170: set 170 so the HVAC 12 minutes is real too?
@@ -278,6 +294,15 @@ The same chat finished the electrical ideation in `KPMYT/niche-research` (17 ini
 
 ## Next actions (in order)
 
+1. **Upload** the session 18 build (`dist/`): `plumbing-scripts`, the four plumbing persona skills, `plumbing-ideation` and `script-writer`, together (delete the older copies first).
+2. **Answer P24-1 to P24-4** above, then re-run the iter-22 problem cases (Vintage's reference run for own words; Mark and Werner for the fresh CTA and subscribe wording and no end recap) as iter-23.
+3. **Rewrite the plumbing test briefs** for P22 and P24 before the next round (iter-22's judge: the iter-19 briefs still steer an end tally and a limit line in the hook).
+4. Older items still open: see "Earlier next actions" and the open questions.
+
+## Earlier next actions (before P21; kept for the record)
+
+**The P21 rebuild list as it stood at session 15** (done in sessions 16 and 17):
+
 **The rebuild (P21), session 16:**
 1. Read `CLAUDE.md`, this file, `PROPOSALS.md` P21, and `tests/iterations/iter-08/` to `iter-13/` (each `RESULTS.md` and judge report).
 2. **Style first** (Scarlett, Diane). Build the new channel skills from `drafts/lite-scarlett-starling-DRAFT.md` and `drafts/lite-diane-de-chambray-DRAFT.md`:
@@ -297,7 +322,7 @@ The same chat finished the electrical ideation in `KPMYT/niche-research` (17 ini
    - the voice's snorts
    - fixes 4a-4d (some fall away in the rebuild)
 
-## Earlier next actions (before P21; kept for the record)
+**Before P21:**
 
 **Style (next):**
 1. Read `CLAUDE.md`, this file, `HANDOFF.md` §3 (the session 14 blocks), `style-scripts/SKILL.md`, both style profiles and `tests/iterations/iter-07/CHANGES.md`.
