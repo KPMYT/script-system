@@ -1,6 +1,8 @@
 # Installing the skills
 
-**Version:** 2026-11-15 (library commit e13d768)
+**Version:** 2026-12-08 (library commit 3ccb2e6)
+
+**P24 and P25 (2026-12-08, plumbing):** each plumbing video now carries one free cheat sheet instead of the book, a subscribe line in the middle and a short outro; a reference transcript (TOPIC or FORMAT) can be pasted at START. Upload `plumbing-scripts`, the four plumbing persona skills, `plumbing-ideation` and `script-writer` together (the account's `script-writer` is from 2026-10-29 and doesn't hand plumbing to the pack's own steps).
 
 **P21 (2026-11-06):** `style-scripts`, `scarlett-starling-persona`, `diane-de-chambray-persona`, `plumbing-scripts`, `roger-the-pipe-guy-persona`, `mark-silverbridge-persona`, `vintage-pipefitter-persona`, `werner-finkbeiner-persona`, `hvac-scripts`, `roger-the-hvac-guy-persona`, `woodworking-scripts`, `hank-hardwood-persona` and `dale-oakfield-persona` are the new simple versions (one page per channel, real model transcripts, a short `check.py`): replace each (delete the old, upload the new). **Sawdust Sam is dropped:** delete `sawdust-sam-persona` from the account; this build has none. The table below is from the earlier builds.
 

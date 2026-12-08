@@ -1,7 +1,9 @@
 # Book index: Werner's 101 Free Repairs
 
+> **Not pitched in video** (P24, operator, 2026-12-08). Videos no longer pitch this book: each script carries one free cheat sheet instead, and the book is sold by email only. Its contents are kept here for the record; a script never mentions the book.
+
 - **Channel:** Werner Finkbeiner. **Author:** Werner Finkbeiner (as printed on the title page and in the running header of every repair page).
-- **Exact printed title** (used in CTA markers): Werner's 101 Free Repairs. The title page adds the subtitle "The German Way to Fix Anything for Free".
+- **Exact printed title** (used in the CTA markers until 2026-12-08): Werner's 101 Free Repairs. The title page adds the subtitle "The German Way to Fix Anything for Free".
 - **What's in it:** twelve chapters and 101 numbered repairs. Chapter 1 frames the book (the ninety-five-dollar garbage-disposal call, the book's thesis, the four named ideas, how to use the book); chapters 2 to 11 hold the repairs; chapter 12 is where to start. Each repair page carries "The Problem", "The Old Way", "What You Need", "When to Stop" and "Money Saved" (from chapter 3 on, several repairs drop the "The Problem" label but keep the other four).
 - **Source:** the text the operator pasted into the chat on 2026-10-27 (the whole book, from the title page to page 511). The PDF itself (werner's_101_free_repairs_ebook.pdf, 115 MB, in the channel's 3_EBOOKS folder in Drive) can't be read by the Drive tools: Drive returns no text for it and it is over the 10 MB download limit.
 - **Page numbers:** the pasted text carries one page number at the foot of each page, 3 to 511. The pages below are those numbers: a repair's page is the page its title starts on. They are close to, but not checked against, a PDF reader's page count.

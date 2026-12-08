@@ -5,11 +5,11 @@ description: Writes YouTube scripts for the operator's channels. Runs whenever s
 
 # Script writer (the core)
 
-**Version:** 2026-11-15 (library commit e13d768)
+**Version:** 2026-12-08 (library commit 3ccb2e6)
 
 When someone types **START**, open `core/workflow.md` (in this skill's folder) and follow section 1: the channel question.
 
-**Then, for plumbing, style, HVAC and woodworking (the simple packs, P21):** the channel's niche pack takes over. Open that pack's `SKILL.md` and follow its steps exactly; they replace `core/workflow.md` sections 2 to 6. Read only what the pack says to read (the channel's page, one model transcript, the title and brief, its price guide or book index where it says so). Run the pack's own `check.py`, never `core/script-scanner.py`, and give the output its last step lays out. Don't ask for a rotation log or a research pack unless the pack asks for one, and don't run the core audit.
+**Then, for plumbing, style, HVAC and woodworking (the simple packs, P21):** the channel's niche pack takes over. Open that pack's `SKILL.md` and follow its steps exactly; they replace `core/workflow.md` sections 2 to 6. Read only what the pack says to read (the channel's page, one model transcript or the reference transcript the VA pastes, the title and brief, and whatever else the pack names, such as its price guide, its cheat sheets or a book index). Run the pack's own `check.py`, never `core/script-scanner.py`, and give the output its last step lays out. Don't ask for a rotation log or a research pack unless the pack asks for one, and don't run the core audit.
 
 **For electrical (Frederick Barnes):** follow `core/workflow.md` from section 1 to the end, as before. Everything else is loaded from there.
 
@@ -22,15 +22,15 @@ The script system is split into separate skills, one per layer. They're all inst
 | the niche pack `woodworking-scripts` | the **woodworking-scripts** skill: its `SKILL.md` is the pack's steps, plus `check.py` and its `references/` folder |
 | the persona profile `personas/hank-hardwood.md` | the **hank-hardwood-persona** skill: its `SKILL.md` is the profile |
 | the persona profile `personas/dale-oakfield.md` | the **dale-oakfield-persona** skill: its `SKILL.md` is the profile |
-| the niche pack `plumbing-scripts` | the **plumbing-scripts** skill: its `SKILL.md` is the pack's steps, plus `check.py` and its `references/` folder (models, price guide) |
+| the niche pack `plumbing-scripts` | the **plumbing-scripts** skill: its `SKILL.md` is the pack's steps, plus `check.py` and its `references/` folder (models, price guide, and `cheat-sheets.md`, the free cheat sheets read on every plumbing script) |
 | the persona profile `personas/roger-the-pipe-guy.md` | the **roger-the-pipe-guy-persona** skill: its `SKILL.md` is the profile |
 | the persona profile `personas/mark-silverbridge.md` | the **mark-silverbridge-persona** skill: its `SKILL.md` is the profile |
-| the persona profile `personas/vintage-pipefitter.md` | the **vintage-pipefitter-persona** skill: its `SKILL.md` is the profile (this channel has no book) |
+| the persona profile `personas/vintage-pipefitter.md` | the **vintage-pipefitter-persona** skill: its `SKILL.md` is the profile (his book is not pitched in video) |
 | the niche pack `electrical-scripts` | the **electrical-scripts** skill: its `SKILL.md` is the pack's rules, plus its `references/` folder (with `references/models/`) |
 | the persona profile `personas/frederick-barnes.md` | the **frederick-barnes-persona** skill: its `SKILL.md` is the profile (this channel has no book) |
 | the niche pack `hvac-scripts` | the **hvac-scripts** skill: its `SKILL.md` is the pack's steps, plus `check.py` and its `references/` folder |
 | the persona profile `personas/roger-the-hvac-guy.md` | the **roger-the-hvac-guy-persona** skill: its `SKILL.md` is the profile (this channel has no book for now) |
-| the persona profile `personas/werner-finkbeiner.md` | the **werner-finkbeiner-persona** skill: its `SKILL.md` is the profile, plus his book index |
+| the persona profile `personas/werner-finkbeiner.md` | the **werner-finkbeiner-persona** skill: its `SKILL.md` is the profile, plus his book index (not pitched in video) |
 | the niche pack `style-scripts` | the **style-scripts** skill: its `SKILL.md` is the pack's steps, plus `check.py` and its `references/` folder |
 | the persona profile `personas/scarlett-starling.md` | the **scarlett-starling-persona** skill: its `SKILL.md` is the profile |
 | the persona profile `personas/diane-de-chambray.md` | the **diane-de-chambray-persona** skill: its `SKILL.md` is the profile |
