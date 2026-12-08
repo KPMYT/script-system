@@ -1166,6 +1166,22 @@ check("110. P24/P25 after iter-22: the brief and the reference win over the shee
       and "never their sentences reworded in their order" in sk110 and "**Write beats 1 and 2 fresh**" in sk110 and "\"Show transcript\"" in sk110
       and "always win over a sheet" in open(f"{ROOT}/ideation/plumbing-ideation/SKILL.md").read(), "")
 
+# 111. the operator, 2026-12-08 ("1.2 yes agreed"): a drain with chemical cleaner in it is never opened, whatever the brief says;
+#      a reference's claim a sheet says is false is left out (the pack's rule)
+P,ci,tail=fx24("werner")
+Q=P[:]; Q.insert(ci-2,"If anyone poured a chemical drain cleaner down this sink, put on gloves and goggles before the nut comes off.")
+r111a=run24("werner",Q,tail)
+P,ci,tail=fx24("vintage")
+Q=P[:]; Q.insert(ci-2,"If the sink is still slow, take the trap off and empty it into a bucket. And if there is chemical drain cleaner in there, don't plunge it.")
+r111b=run24("vintage",Q,tail)
+Q=P[:]; Q.insert(ci-2,"If the sink is still slow, take the trap off and empty it into a bucket. And if there is chemical drain cleaner in there, don't plunge it and don't open the trap.")
+r111c=run24("vintage",Q,tail)
+sk111=open(f"{PL}/SKILL.md").read()
+pages111=[n for n in ("roger-the-pipe-guy","mark-silverbridge","vintage-pipefitter","werner-finkbeiner") if "never plunged, snaked or opened" not in open(f"{PERS}/{n}.md").read()]
+check("111. a drain with chemical cleaner in it is never opened: opening it fails, a trap job beside a cleaner line with no 'never open' fails, saying so passes; the pack drops a reference's false claim; all four pages",
+      "FAIL safety: a drain opened with chemical cleaner in it" in r111a[1] and "FAIL safety: chemical cleaner and taking the drain apart" in r111b[1] and r111c[0]==0
+      and "a claim that a cheat sheet says is false or doesn't work" in sk111 and not pages111, r111a[1][-300:]+r111b[1][-300:]+r111c[1][-300:]+str(pages111))
+
 for name,ok,detail in results:
     print(("PASS " if ok else "FAIL ")+name+("" if ok else f"\n      -> {detail[:900]}"))
 print(f"\n{sum(ok for _,ok,_ in results)}/{len(results)} passed")

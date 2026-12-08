@@ -29,7 +29,9 @@ CFG = {
         sub="If this is helping you so far, subscribing to the Vintage Pipefitter is the best way to keep these coming.",
         desc="A few minutes a week that keep every drain in the house running clear: what never goes down, and the routine.",
         pin="The whole routine that keeps your drains clear is on one page in the free Never-Clog Routine Cheat Sheet, link at the top of the description."),
-    "werner": dict(rm=r"===START CTA\(.*?\)===\n.*?===END CTA===\n\n?", before="Number four", type="Talking Head",
+    "werner": dict(rm=r"===START CTA\(.*?\)===\n.*?===END CTA===\n\n?",
+        swap=("If anyone poured a chemical drain cleaner down this sink, put on gloves and goggles before the nut comes off, because what comes out of that pipe can burn skin and eyes.",
+              "If anyone poured a chemical drain cleaner down this sink, do not take the nut off at all, because what comes out of that pipe can burn skin and eyes."), before="Number four", type="Talking Head",
         sheet="02 The Never-Clog Routine", why="a stuck stopper is upkeep, and the routine has the stopper clean every three months",
         cta="===START CTA(Cheat Sheet)===\nThat is the stopper moving again. The next time a drain starts to slow, start with my Never-Clog Routine Cheat Sheet. It has the whole routine on one page. It is free to download, and it is the top link in the description.\n===END CTA===",
         sub="If you are finding this valuable so far, please consider subscribing. It helps me bring you more content like this.",
@@ -41,6 +43,9 @@ for c, k in CFG.items():
     s = open(f"{IT}/run-{c}/script.txt").read()
     s, n = re.subn(k["rm"], "", s, flags=re.M | re.S)
     assert n == 1, c
+    if k.get("swap"):   # 2026-12-08: a drain with chemical cleaner in it is never opened (iter-19's Werner line opened it)
+        assert s.count(k["swap"][0]) == 1, c
+        s = s.replace(*k["swap"])
     if k.get("drop"):   # iter-22: a recap sentence near the end now fails check.py
         assert s.count(k["drop"]) == 1, c
         s = s.replace(k["drop"], "")
