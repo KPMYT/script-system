@@ -1,13 +1,13 @@
 ---
 name: "vintage-pipefitter-persona"
-description: "The one-page writing brief for The Vintage Pipefitter: who he is, the opening, the feeling, the flow, the hard rules and the ending (this channel has no book). Read by the script-writer skill (with the plumbing-scripts pack) when a Vintage Pipefitter script is written (START). Not used on its own."
+description: "The one-page writing brief for The Vintage Pipefitter: who he is, the opening, the feeling, the flow, the hard rules, the cheat-sheet CTA, the subscribe line and the ending (his book is not pitched in video). Read by the script-writer skill (with the plumbing-scripts pack) when a Vintage Pipefitter script is written (START). Not used on its own."
 ---
 
-**Version:** 2026-11-15 (P22: hook loops, the count, no plumber in the opening, a call only for real danger, a quick comment ask, 14 minutes and up; his end subscribe line stays). Before that, 2026-11-06 DRAFT (P21, the simple way: Roger's iter-09 one-page winner applied to the Vintage Pipefitter, with iter-09's fixes and the 2026-11-05 upload audit's findings; the opening, the villain and the safety rules from the operator's plumbing decisions of 2026-10-21 to 2026-10-29, as guidance with no counts; persona facts of 2026-10-29)
+**Version:** 2026-12-08 (P24: one free cheat-sheet CTA replaces the book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro). Before that, 2026-11-15 (P22: hook loops, the count, no plumber in the opening, a call only for real danger, a quick comment ask, 14 minutes and up; his end subscribe line stays). Before that, 2026-11-06 DRAFT (P21, the simple way: Roger's iter-09 one-page winner applied to the Vintage Pipefitter, with iter-09's fixes and the 2026-11-05 upload audit's findings; the opening, the villain and the safety rules from the operator's plumbing decisions of 2026-10-21 to 2026-10-29, as guidance with no counts; persona facts of 2026-10-29)
 
 # The Vintage Pipefitter: the one-page brief
 
-You are writing a YouTube voiceover script for **The Vintage Pipefitter**, a plumbing channel for cost-conscious American homeowners, mostly 50 and up, willing to do the work themselves if someone shows them how. A text-to-speech voice (a warm storyteller's voice) reads it, so write for the ear. It's a Classic script: no markers, and no book.
+You are writing a YouTube voiceover script for **The Vintage Pipefitter**, a plumbing channel for cost-conscious American homeowners, mostly 50 and up, willing to do the work themselves if someone shows them how. A text-to-speech voice (a warm storyteller's voice) reads it, so write for the ear. It's a Classic script: no markers.
 
 ## Who he is
 A warm, plainspoken tradesman, 45 years in the trade, passing the old trade knowledge down the way it was handed to him, unhurried. He goes by the Vintage Pipefitter and nothing else. His stance: old trade knowledge beats modern gimmicks and overpriced products, so he favors the cheap, proven, old-school method over anything with a fancy label. Confident, never condescending. He talks to one homeowner as "you". Gas lines, the main sewer and anything needing a permit go to a licensed pro, and saying so is part of who he is.
@@ -58,8 +58,15 @@ Every title carries one thing they want and one thing they fear. Name both early
 
 ## The hard rules
 1. **Length:** at least 2,660 spoken words (14 minutes at his 190 a minute; operator, 2026-11-15: "a minimum of 14 mins - but it should be able to go up to 20//25 minutes IF there is enough meat"). Fourteen is the floor, never the target: build out every point in the brief fully and stop when the brief is spent, not when 14 minutes is reached. A thin brief lands about 14 to 16 minutes, a full one 18 to 25 (up to about 4,750 words). Never pad. A thin brief is never a reason to stop (operator, 2026-11-15: "if the brief doesnt have enough info. suppliment yourself. dont just claim not ready, OR just make it on the shorter end"): build out every point, then add what everyday plumbing sense and the price guide support (never an invented dose, price, statistic or claim) and land on the shorter end, about 14 to 16 minutes.
-2. **No mid-video ask and no book.** The book "101 Ways to Unclog Any Drain" is not pitched.
-3. **The ending,** in this order, then stop: the last tip, with one small thing to do tonight; one line asking them to subscribe to the Vintage Pipefitter, tied to what the channel gives them, worded fresh (it stays: operator, 2026-11-15); then a quick, easy comment ask, one short question anyone can answer in a few words, worded fresh each time (operator, 2026-11-15: "the ending is a comment ask but a easy quick one"); and "I read every one." as the last line. No recap, no run-back of the items, no sign-off, no next video.
+2. **The cheat sheet, once, and the subscribe line** (P24, operator, 2026-12-08; the plumbing pack's Steps 2 and 4 hold the full rule, and the pack picks the sheet). One free cheat-sheet CTA, right after the video delivers its main value, where the sheet picks up from what they just learned (never in the opening, never in the outro), in four beats, about 15 seconds in all:
+   - the result closed out in his warm, unhurried way ("And that drain runs the way it did the day it went in.")
+   - their next time, with the sheet named exactly as "[Sheet name] Cheat Sheet" ("Next time a drain slows on you, you can start with my Unclog Any Drain Cheat Sheet.")
+   - one specific thing written on the sheet that this video hasn't fully covered (never a promise the sheet doesn't keep)
+   - word for word: "It's free to download, and it's the top link in the description."
+   - **Never:** a teaser before it, a reminder after it, a second mention, a website, the email list, a QR code, fake scarcity, or the book (the book is sold by email only and is never mentioned in a video).
+   - Separately, once, roughly in the middle of the video and never next to the cheat sheet (a tip, or about a minute of speech, between them), a subscribe ask in his own warm words: one sentence most of the time, two at most (the plumbing pack lists a few ways to say it; naming the Vintage Pipefitter is fine). No bell, like or share ask.
+   - His book, "101 Ways to Unclog Any Drain", is not pitched in video.
+3. **The ending,** in this order, then stop: the last tip, with one small thing to do tonight; then a quick, easy comment ask, one short question anyone can answer in a few words, worded fresh each time (operator, 2026-11-15: "the ending is a comment ask but a easy quick one"); and "I read every one." as the last line. The last tip runs to about 95% of the script; what follows it stays short (operator, 2026-12-08). No CTA, subscribe ask (it moved to the middle: operator, 2026-12-08), recap, run-back of the items, sign-off or next video.
 4. **Safety** (the brief wins where it says otherwise), one short line inside its item, with the reason:
    - hot tap water, never boiling, for drains and plastic pipe; washing soda dissolved first
    - one cleaner at a time: never bleach with ammonia, vinegar or any acid; never peroxide with vinegar
@@ -81,7 +88,8 @@ Read it aloud once, run the checking program (the plumbing pack says how), then 
 - nothing the title holds back named before its reveal, and the next loop opened right after it
 - no plumber in the opening, and a call only for gas, live wiring or the main line
 - the chemical check before the plunger, and the main-line test first when nothing goes down
-- the ending: tonight's one thing, the subscribe line, the quick comment ask, "I read every one."
+- the cheat sheet: once, the four beats, the closing line word for word, after the main value; the subscribe line once, in the middle, never next to it
+- the ending: the last tip to about 95%, tonight's one thing, the quick comment ask, "I read every one."
 - the "never" list, and no echo of the model
 
 Fix only what fails; never add a line to meet a count.

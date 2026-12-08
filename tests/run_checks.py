@@ -23,13 +23,14 @@ OWW=f"{OLD}/woodworking-scripts"; OPL=f"{OLD}/plumbing-scripts"; OHV=f"{OLD}/hva
 HV=f"{ROOT}/hvac-scripts"; STY=f"{ROOT}/style-scripts"
 NPACK={"style":STY,"plumbing":PL,"hvac":HV,"woodworking":WW}
 IT=f"{ROOT}/tests/iterations"
+FX24=f"{ROOT}/tests/fixtures/p24-plumbing"   # P24 (2026-12-08): the iter-19 plumbing scripts with the cheat-sheet CTA and the subscribe line (TEST)
 # the saved P21 test scripts: (pack, script, channel, brief); the title is the brief's TITLE line
 P21_RUNS=[("style",f"{IT}/iter-20/run-scarlett/script-v2.txt","scarlett",f"{IT}/iter-20/brief-scarlett.txt"),
           ("style",f"{IT}/iter-20/run-diane/script-v2.txt","diane",f"{IT}/iter-20/brief-diane.txt"),
-          ("plumbing",f"{IT}/iter-19/run-roger/script.txt","roger",f"{IT}/iter-19/brief-roger.txt"),
-          ("plumbing",f"{IT}/iter-19/run-mark/script.txt","mark",f"{IT}/iter-19/brief-mark.txt"),
-          ("plumbing",f"{IT}/iter-19/run-vintage/script.txt","vintage",f"{IT}/iter-19/brief-vintage.txt"),
-          ("plumbing",f"{IT}/iter-19/run-werner/script.txt","werner",f"{IT}/iter-19/brief-werner.txt"),
+          ("plumbing",f"{FX24}/roger.txt","roger",f"{IT}/iter-19/brief-roger.txt"),
+          ("plumbing",f"{FX24}/mark.txt","mark",f"{IT}/iter-19/brief-mark.txt"),
+          ("plumbing",f"{FX24}/vintage.txt","vintage",f"{IT}/iter-19/brief-vintage.txt"),
+          ("plumbing",f"{FX24}/werner.txt","werner",f"{IT}/iter-19/brief-werner.txt"),
           ("hvac",f"{IT}/iter-17/run-new/script.txt","roger-hvac",f"{IT}/iter-17/brief.txt"),
           ("woodworking",f"{IT}/iter-18/run-hank/script.txt","hank",f"{IT}/iter-18/brief-hank.txt"),
           ("woodworking",f"{IT}/iter-18/run-dale/script.txt","dale",f"{IT}/iter-18/brief-dale.txt")]
@@ -292,7 +293,7 @@ check("20. once-per-script phrases from a niche pack: one use passes, a second u
 
 # ---- the plumbing pack (step 4, 2026-10-21) ----
 # P21: PLR and the three profiles here are the archived files, read-only fixtures for the core scanner checks (29, 30, 32, 63, 74);
-# the new pack's rules are tested through plumbing-scripts/check.py on the saved iter-19 scripts (P22, 2026-11-15; iter-16 was written to the pre-P22 rules).
+# the new pack's rules are tested through plumbing-scripts/check.py on the saved iter-19 scripts (P22, 2026-11-15; iter-16 was written to the pre-P22 rules), converted for P24 in tests/fixtures/p24-plumbing/ (2026-12-08).
 PLR=f"{OPL}/SKILL.md"; ROGER=f"{OPERS}/roger-the-pipe-guy.md"; MARK=f"{OPERS}/mark-silverbridge.md"; VINT=f"{OPERS}/vintage-pipefitter.md"
 want={"title":"required","brief":"required","research-pack":"not used","rotation-log":"required"}   # the electrical inputs (check 46)
 def facts_of(p): return [l.strip() for l in re.findall(r"```scanner\n(.*?)```",open(p).read(),re.S)[0].splitlines()]
@@ -302,7 +303,7 @@ def passing(channel):
 
 # 21. retired 2026-11-06, P21: the plumbing pack has no inputs block (title and brief are listed in words; the rotation log is dropped)
 
-# 22. plumbing bans (P21: retargeted from the scanner block to check.py): each planted ban fails on Roger's passing iter-19 script;
+# 22. plumbing bans (P21: retargeted from the scanner block to check.py): each planted ban fails on Roger's passing P24 example (iter-19, converted);
 #     a once-phrase used twice fails
 p22={"a first-person test or demonstration":"I tested all three on a slow sink.","pointing at the screen":"Look at the trap on the left before you start.",
      "a template stock line":"It's not a scam, it's just economics.","hype that got mocked":"It looked like a horror movie under there.",
@@ -329,10 +330,11 @@ check("24. copy guard: a twelve-word run lifted from each of the seven plumbing 
       len(PLM)==7 and not miss24, f"models={len(PLM)} not caught: {miss24}")
 
 # 25. the plumbing channels' fixed facts (P21: retargeted from the profiles' scanner blocks to check.py's CHANNELS)
-check("25. plumbing check.py: names, tenures 45, 40, 45, 30; Roger's, Mark's and Werner's books; the Vintage Pipefitter has none",
+# P24 (2026-12-08): no channel pitches a book in video; every channel ends on the comment ask, and the book settings are gone from CHANNELS
+check("25. plumbing check.py: names, tenures 45, 40, 45, 30; no book settings left (P24: the cheat sheet replaces the book on all four)",
       [plc[c]["name"] for c in ("roger","mark","vintage","werner")]==["Roger the Pipe Guy","Mark Silverbridge","The Vintage Pipefitter","Werner Finkbeiner"]
       and [plc[c]["tenure"] for c in ("roger","mark","vintage","werner")]==[45,40,45,30]
-      and all(plc[c]["end"]=="book" and plc[c]["spoken"] for c in ("roger","mark","werner")) and plc["vintage"]["end"]=="subscribe" and plc["vintage"]["spoken"] is None, "")
+      and not any(k in plc[c] for c in plc for k in ("end","spoken","printed","fixed","mid")), "")
 c25=plant("roger","In 40 years as a plumber I never saw this.")
 check("25b. a plumbing tenure that differs from the channel's fails on Roger's passing script", "FAIL tenure: 40 years; the channel's figure is 45" in c25[1], c25[1][-400:])
 
@@ -809,16 +811,19 @@ check("72. reframe floor: a same-verb flip across two sentences is caught; instr
       "REFRAME FLOOR (H21): 1" in o5 and "REFRAME FLOOR (H21): 0" in o6, o5[-300:]+o6[-300:])
 
 # 70. Werner (relaunched 2026-10-27; P21: retargeted from his profile's scanner block to plumbing-scripts/check.py and his page):
-#     Talking Head with his printed title in the markers, the mentor line word for word, tenure 30, no contractions, 181 words a minute;
-#     row 9 ready; the book index; in the build; his passing iter-19 script passes and his banned lines fail on it
+#     Talking Head, tenure 30, no contractions, 181 words a minute; P24 (2026-12-08): his markers are ===START CTA(Cheat Sheet)===,
+#     and the mentor line (once said word for word in his book block) is now banned;
+#     row 9 ready; the book index; in the build; his passing P24 example (iter-19, converted) passes and his banned lines fail on it
 wc_=plc["werner"]; wp=open(f"{PERS}/werner-finkbeiner.md").read()
 bad_w=["I am Werner Finkbeiner, and this is my channel.","My grandfather showed me this.","When I came to America, the pipes surprised me.",
        "A bottle costs about one euro.","Enough for today.","My father showed me this.","Bertha kept a coffee can by the sink.","My neighbor Marcus tried it.",
-       "In 25 years as a plumber I never saw this.","Achtung, this is important.","Three small things for this week, then.","Werner Finkbinder wrote it down."]
+       "In 25 years as a plumber I never saw this.","Achtung, this is important.","Three small things for this week, then.","Werner Finkbinder wrote it down.",
+       "My old mentor taught me this trade, and he always said to check the seal first."]
 w_pass=[l for l in bad_w if plant("werner",l)[0]!=1]
 chan=open(f"{CORE}/channels.md").read(); bs=open(f"{ROOT}/tools/build_skills.py").read()
-check("70. Werner: check.py's entry (Talking Head, his printed title, the mentor line, tenure 30, no contractions, 181 wpm); row 9 ready; the book index; in the build; his script passes, his banned lines fail",
-      wc_["type"]=="talking" and wc_["printed"]=="Werner's 101 Free Repairs" and wc_["fixed"].startswith("My old mentor taught me this trade")
+pcm=load_check("plumbing")
+check("70. Werner: check.py's entry (Talking Head, the cheat-sheet marker, tenure 30, no contractions, 181 wpm); row 9 ready; the book index (not pitched); in the build; his script passes, his banned lines (the mentor line too) fail",
+      wc_["type"]=="talking" and pcm.WERNER_START=="===START CTA(Cheat Sheet)===" and "printed" not in wc_
       and wc_["tenure"]==30 and wc_["contractions"] is False and wc_["wpm"]==181 and "Werner Finkbeiner" in wp
       and "| 9 | Werner Finkbeiner | `plumbing-scripts` | `personas/werner-finkbeiner.md` | ready |" in chan
       and '"werner-finkbeiner": ("Werner Finkbeiner", "personas/werner-finkbeiner.md"' in bs
@@ -971,7 +976,7 @@ bad94=[]
 for pk,script,ch_,brief in P21_RUNS:
     code_,out_=pack_check(pk,open(script).read(),ch_,brief)
     if code_!=0 or not out_.rstrip().endswith("RESULT: PASS"): bad94.append(f"{os.path.relpath(script,ROOT)} ({ch_}): {out_[-300:]}")
-check("94. P21: each pack's check.py passes its saved test scripts (iter-20 Scarlett and Diane (style, P23), iter-19 four runs (plumbing, P22), iter-17 run-new, iter-18 two runs)",
+check("94. P21: each pack's check.py passes its saved test scripts (iter-20 Scarlett and Diane (style, P23), the four P24 plumbing examples (iter-19 converted, tests/fixtures/p24-plumbing), iter-17 run-new, iter-18 two runs)",
       len(P21_RUNS)==9 and not bad94, " | ".join(bad94))
 
 # 95. every "Signature phrases" quote in each model file occurs exactly (whitespace joined) in that file's transcript.
@@ -1016,6 +1021,120 @@ check("98. P21 build list: the 13 skills (4 packs, 9 persona pages) are built an
       and not os.path.exists(f"{PERS}/sawdust-sam.md") and os.path.isfile(f"{OPERS}/sawdust-sam.md") and os.path.isfile(f"{OPERS}/books/sawdust-sam-book.md")
       and "| 6 | Sawdust Sam | `woodworking-scripts` | `archive/pre-p21-2026-11-06/personas/sawdust-sam.md` | dropped |" in open(f"{CORE}/channels.md").read(),
       f"missing from build: {sorted(want98-built98)}; P21_SKILLS: {sorted(set(b98.P21_SKILLS)^want98)}")
+
+# ---- P24 and P25 (operator 2026-12-08): the cheat-sheet CTA, the subscribe line, the short outro, the reference transcript ----
+# The passing scripts are the four TEST examples in tests/fixtures/p24-plumbing/ (iter-19's scripts converted by the main session;
+# make_fixtures.py rebuilds them). Each plant below changes one thing in a passing example and expects check.py to fail it.
+CL24={True:"It's free to download, and it's the top link in the description.",False:"It is free to download, and it is the top link in the description."}
+def fx24(c):
+    """(paragraphs, index of the CTA paragraph, the CHECK/DESCRIPTION/PINNED tail) of a channel's example."""
+    body,tail=open(f"{FX24}/{c}.txt").read().split("\n\nCHECK:",1); P=body.split("\n\n")
+    return P,next(i for i,p in enumerate(P) if "top link in the description" in p),"\n\nCHECK:"+tail
+def run24(c,P,tail,extra=()):
+    pk,_,ch_,br=run_of(c)
+    with tempfile.NamedTemporaryFile("w",suffix=".txt",delete=False) as t: t.write("\n\n".join(P)+tail); p=t.name
+    r=subprocess.run([sys.executable,"-B",f"{PL}/check.py",p,"--channel",c,"--title",title_of(br),"--brief",br,*extra],capture_output=True,text=True)
+    return r.returncode,r.stdout+r.stderr
+def plants24(c):
+    """The seven planted failures the operator listed, each with the FAIL label that must appear."""
+    P,ci,tail=fx24(c); cta=P[ci]; rest=P[:ci]+P[ci+1:]; out={}
+    out["no CTA"]=(rest,"FAIL cheat-sheet CTA: no cheat-sheet CTA")
+    Q=P[:]; Q.insert(len(Q)-6,cta); out["two CTAs"]=(Q,"the closing line is said 2 times")
+    Q=rest[:]; Q.insert(2,cta); out["CTA in the opening"]=(Q,"FAIL CTA place: the CTA starts at")
+    Q=rest[:]; Q.insert(len(Q)-1,cta); out["CTA in the ending"]=(Q,"in the ending")
+    Q=P[:]; Q.insert(ci+3,"There is more on this in my book."); out["book mentioned"]=(Q,"FAIL banned: the book")
+    Q=P[:]; Q[ci]=cta.replace(" "+CL24[True],"").replace(" "+CL24[False],""); out["closing line missing"]=(Q,"FAIL closing line: the CTA must close with this line")
+    Q=P[:]; Q[0]=re.sub(r"CHEAT SHEET: \d\d [^,]*,","CHEAT SHEET: 07 Water Heater Yearly Care,",Q[0]); out["sheet name mismatch"]=(Q,"FAIL sheet name: the CTA must name 'Water Heater Yearly Care Cheat Sheet'")
+    return out,tail
+
+# 99. the cheat sheets: the operator's file is in the pack, word for word; check.py reads all eight names from it; the pack and the
+#     four pages require it, and the pack carries the pick order and the 00 fallback
+pc24=load_check("plumbing"); sh24=pc24.load_sheets(f"{PL}/references/cheat-sheets.md"); sk24=open(f"{PL}/SKILL.md").read()
+want99={"00":"Home Plumbing Survival Sheet","01":"Unclog Any Drain","02":"The Never-Clog Routine","03":"Toilet Troubleshooter",
+        "04":"The Remedy Chart","05":"Fitting Chooser","06":"Limescale and Hard Water","07":"Water Heater Yearly Care"}
+nopage99=[n for n in ("roger-the-pipe-guy","mark-silverbridge","vintage-pipefitter","werner-finkbeiner") if "cheat sheet" not in open(f"{PERS}/{n}.md").read().lower()]
+check("99. P24: cheat-sheets.md is in the pack and check.py reads its eight sheets; SKILL.md requires it, gives the pick order and the 00 fallback; all four pages carry the cheat sheet",
+      sh24==want99 and "references/cheat-sheets.md" in sk24 and "CHEAT SHEET:" in sk24 and "00" in sk24 and not nopage99
+      and pc24.CLOSE_LINE[True]==CL24[True] and pc24.CLOSE_LINE[False]==CL24[False], f"sheets={sh24} pages without it: {nopage99}")
+
+# 100. the four examples pass, and the operator's seven planted failures fail on every channel, each for its own reason
+miss100=[]; ok100=[]
+for c in ("roger","mark","vintage","werner"):
+    ok100.append(passing(c)[0]==0)
+    pl,tail=plants24(c)
+    for lab,(Q,want) in pl.items():
+        rc,o=run24(c,Q,tail)
+        if rc!=1 or want not in o: miss100.append(f"{c}: {lab}")
+check("100. P24: the four examples pass; no CTA, two CTAs, CTA in the opening, CTA in the ending, the book, no closing line and a sheet-name mismatch each fail on all four channels",
+      all(ok100) and not miss100, f"examples passing: {ok100}; not failing as expected: {miss100}")
+
+# 101. the closing line: each channel's own form only (Mark and Werner never contract); Werner's CTA sits in ===START CTA(Cheat Sheet)=== markers
+P,ci,tail=fx24("roger"); Q=P[:]; Q[ci]=Q[ci].replace(CL24[True],CL24[False]); r101a=run24("roger",Q,tail)
+P,ci,tail=fx24("mark"); Q=P[:]; Q[ci]=Q[ci].replace(CL24[False],CL24[True]); r101b=run24("mark",Q,tail)
+P,ci,tail=fx24("werner"); Q=P[:]; Q[ci]=Q[ci].replace("===START CTA(Cheat Sheet)===","===START CTA(Werner's 101 Free Repairs)==="); r101c=run24("werner",Q,tail)
+Q=P[:]; Q[ci]=re.sub(r"===(?:START CTA\(Cheat Sheet\)|END CTA)===\n?","",Q[ci]).strip(); r101d=run24("werner",Q,tail)
+check("101. P24: the other channels' closing-line form fails (Roger, Mark); Werner's old book marker fails, and so does his CTA without markers",
+      "FAIL closing line" in r101a[1] and "FAIL closing line" in r101b[1] and "FAIL CTA marker: the start marker must read ===START CTA(Cheat Sheet)===" in r101c[1]
+      and "FAIL CTA blocks: need exactly one CTA block" in r101d[1], r101a[1][-300:]+r101b[1][-300:]+r101c[1][-300:]+r101d[1][-300:])
+
+# 102. the subscribe line (operator 2026-12-08): one or two sentences, roughly the middle, never next to the cheat sheet; a bell ask is banned
+bad102=[]
+for c in ("roger","werner"):
+    P,ci,tail=fx24(c); si=next(i for i,p in enumerate(P) if re.search(r"\bsubscrib",p) and len(p)<200)
+    cases={"no subscribe line":(P[:si]+P[si+1:],"FAIL subscribe: no subscribe line"),
+           "next to the CTA":(lambda Q:(Q.insert(Q.index(P[ci])+1,P[si]),Q)[1])(P[:si]+P[si+1:]),
+           "early":(lambda Q:(Q.insert(3,P[si]),Q)[1])(P[:si]+P[si+1:]),
+           "three sentences":(P[:si]+["If you're finding this useful so far, please consider subscribing. Subscribing helps me a lot. So please subscribe."]+P[si+1:],"subscribe asked in 3 sentences"),
+           "twice":(P[:si+3]+["And if you haven't yet, subscribe."]+P[si+3:],"subscribe asked in 2 sentences"),
+           "a bell ask":(P[:si]+[P[si]+" Hit the bell so you never miss one."]+P[si+1:],"FAIL banned: a like, bell or share ask")}
+    cases["next to the CTA"]=(cases["next to the CTA"],"sits next to the cheat-sheet CTA"); cases["early"]=(cases["early"],"roughly the middle")
+    for lab,(Q,want) in cases.items():
+        rc,o=run24(c,Q,tail)
+        if rc!=1 or want not in o: bad102.append(f"{c}: {lab}")
+check("102. P24: the subscribe line fails when missing, next to the CTA, early, three sentences, said twice, or with a bell ask (Roger and Werner)", not bad102, f"not failing: {bad102}")
+
+# 103. the outro (operator 2026-12-08): the last tip runs to about 95%; a long outro after it fails
+fill103=" ".join(["Now let me tell you about the old house on the corner and how the pipes there ran for years without a single problem at all."]*6)
+bad103=[]
+for c in ("roger","werner"):
+    P,ci,tail=fx24(c); Q=P[:]; Q[-1:-1]=[fill103,fill103]; rc,o=run24(c,Q,tail)
+    if rc!=1 or "FAIL outro: the outro after the last tip runs" not in o: bad103.append(c)
+check("103. P24: an outro of more than about 8% after the last tip fails (Roger, Werner)", not bad103, f"not failing: {bad103}")
+
+# 104. the description and the pinned comment under the script
+P,ci,tail=fx24("roger")
+cases104={"no description":(re.sub(r"DESCRIPTION \(first two lines\):\n[^\n]*\n[^\n]*\n","",tail),"FAIL description: no 'DESCRIPTION"),
+          "the book in line two":(tail.replace("with the fix for each.","with the fix for each, and more in my book."),"FAIL description: line two mentions the book"),
+          "a two-sentence pinned comment":(tail.replace("If your toilet is doing something odd, grab","Toilet acting odd? Grab"),"FAIL pinned comment: one sentence"),
+          "a pinned comment ending elsewhere":(tail.replace("link at the top of the description.","link below."),"FAIL pinned comment: it must end")}
+bad104=[lab for lab,(t,want) in cases104.items() if want not in run24("roger",P,t)[1]]
+check("104. P24: a missing description, the book in its second line, a two-sentence pinned comment and one not ending 'link at the top of the description' fail",
+      not bad104, f"not failing: {bad104}")
+
+# 105. P25: the reference transcript is guarded like a model (follow its steps, never its words); with neither brief nor reference, check.py refuses
+ref105=os.path.join(tempfile.mkdtemp(),"reference-TEST.txt")
+open(ref105,"w").write("TEST reference transcript (check 105).\n\nThe old plumber always told me that a slow drain is talking to you and you should listen before it stops for good. Then he would pull the trap.\n")
+P,ci,tail=fx24("roger"); Q=P[:]; Q.insert(4,"A slow drain is talking to you and you should listen before it stops for good.")
+r105=run24("roger",Q,tail,("--reference",ref105))
+r105b=subprocess.run([sys.executable,"-B",f"{PL}/check.py",f"{FX24}/roger.txt","--channel","roger","--title",title_of(run_of("roger")[3])],capture_output=True,text=True)
+r105c=subprocess.run([sys.executable,"-B",f"{PL}/check.py",f"{FX24}/roger.txt","--channel","roger","--title",title_of(run_of("roger")[3]),"--reference",ref105],capture_output=True,text=True)
+check("105. P25: words lifted from the reference transcript fail, traced to it; no brief and no reference fails; a reference alone (no brief) is accepted",
+      "words in a row from reference-TEST.txt" in r105[1] and r105b.returncode==1 and "FAIL inputs: give the brief, a reference transcript, or both" in r105b.stdout
+      and "FAIL inputs" not in r105c.stdout, r105[1][-300:]+r105b.stdout[-200:]+r105c.stdout[-300:])
+
+# 106. no book pitch left: the pack and the four pages never tell the writer to pitch the book; the three book indexes say "not pitched in video";
+#      the old book lines fail check.py
+idx106=[n for n in ("roger-the-pipe-guy","mark-silverbridge","werner-finkbeiner") if "Not pitched in video" not in open(f"{PERS}/books/{n}-book.md").read()]
+old106=["My book, One Hundred Easy Plumbing Fixes, is in the description.","Grab my e-book from the link.","Scan the QR code on screen.",
+        "It's on my website, rogerthepipeguy dot com.","Join my email list and I'll send it to your inbox.","Only a few copies left, so hurry and grab it."]
+pass106=[l for l in old106 if plant("roger",l)[0]!=1]
+check("106. P24: the three book indexes say 'Not pitched in video'; a book line, an e-book, a QR code, a website, the email list and fake scarcity each fail",
+      not idx106 and not pass106, f"indexes unmarked: {idx106}; passing: {pass106}")
+
+# 107. plumbing-ideation: rule 10 (the REFERENCE tags, the list rules, ADD/CHANGE only for a twist) and rule 11 (briefs name no sheet, never contradict one)
+idea=open(f"{ROOT}/ideation/plumbing-ideation/SKILL.md").read()
+check("107. P24/P25: plumbing-ideation carries rule 10 (REFERENCE: TOPIC (process) / TOPIC (list) / FORMAT / none; ADD and CHANGE only for a twist) and rule 11 (no sheet named in a brief)",
+      all(t in idea for t in ("REFERENCE: TOPIC (process)","REFERENCE: TOPIC (list)","REFERENCE: FORMAT","REFERENCE: none","`ADD:`","`CHANGE:`","never name a sheet")), "")
 
 for name,ok,detail in results:
     print(("PASS " if ok else "FAIL ")+name+("" if ok else f"\n      -> {detail[:900]}"))
