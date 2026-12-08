@@ -256,7 +256,7 @@ The same chat finished the electrical ideation in `KPMYT/niche-research` (17 ini
 ## Open questions for the operator
 
 **Plumbing, session 18 (P24 and P25):**
-- P24-1. **Sheet 00's spoken name** reads "Home Plumbing Survival Sheet Cheat Sheet": keep it, or shorten what the video says?
+- ~~P24-1. Sheet 00's spoken name~~ (answered: "change 00s name"): now "Home Plumbing Survival Cheat Sheet". The PDF's own title should match.
 - P24-2. **Chemical cleaner in the drain** (iter-22, Werner): the brief had the viewer open the pivot nut with cleaner in the drain; Sheet 01 says don't open the trap. Now that the brief wins, should a general safety rule (never plunge, snake or open a trap with cleaner in it) go in the pack, so it holds whatever the brief says?
 - P24-3. **Sheet edge cases:** Mark's powders title took 06 (limescale) by the priority order, though 04 covers all three powders; no sheet's "Use for" line names sink stoppers (Werner took 01).
 - P24-4. **A competitor's wrong facts:** with the brief and the reference winning over the sheets, a false claim in a TOPIC reference (TheCheapFix: peroxide "dissolves hair clogs") is only dropped if a safety rule catches it. Keep it so, or should the writer drop claims a sheet says are false?

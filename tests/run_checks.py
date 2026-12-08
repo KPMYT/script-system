@@ -1050,7 +1050,7 @@ def plants24(c):
 # 99. the cheat sheets: the operator's file is in the pack, word for word; check.py reads all eight names from it; the pack and the
 #     four pages require it, and the pack carries the pick order and the 00 fallback
 pc24=load_check("plumbing"); sh24=pc24.load_sheets(f"{PL}/references/cheat-sheets.md"); sk24=open(f"{PL}/SKILL.md").read()
-want99={"00":"Home Plumbing Survival Sheet","01":"Unclog Any Drain","02":"The Never-Clog Routine","03":"Toilet Troubleshooter",
+want99={"00":"Home Plumbing Survival","01":"Unclog Any Drain","02":"The Never-Clog Routine","03":"Toilet Troubleshooter",
         "04":"The Remedy Chart","05":"Fitting Chooser","06":"Limescale and Hard Water","07":"Water Heater Yearly Care"}
 nopage99=[n for n in ("roger-the-pipe-guy","mark-silverbridge","vintage-pipefitter","werner-finkbeiner") if "cheat sheet" not in open(f"{PERS}/{n}.md").read().lower()]
 check("99. P24: cheat-sheets.md is in the pack and check.py reads its eight sheets; SKILL.md requires it, gives the pick order and the 00 fallback; all four pages carry the cheat sheet",
