@@ -246,10 +246,20 @@ def build_ideation_core():
     copytree(os.path.join(ROOT, "ideation", "ideation-core"), out)
     return out
 
+def keep(name):
+    """Dated upload sets and older dated bundles in dist/ are history: a rebuild never deletes them (session 18, 2026-12-08)."""
+    today = datetime.date.today().isoformat()
+    return bool(re.match(r"upload-\d{4}-\d{2}-\d{2}", name)) or (bool(re.search(r"-\d{4}-\d{2}-\d{2}\.zip$", name)) and today not in name)
+
+
 def main():
     if os.path.isdir(DIST):
-        shutil.rmtree(DIST)
-    os.makedirs(DIST)
+        for name in os.listdir(DIST):
+            if keep(name):
+                continue
+            full = os.path.join(DIST, name)
+            shutil.rmtree(full) if os.path.isdir(full) and not os.path.islink(full) else os.remove(full)
+    os.makedirs(DIST, exist_ok=True)
     for folder in (build_script_writer(), *[build_pack(p) for p in PACKS], *[build_persona(s) for s in PERSONAS], build_ideation(), build_ideation("plumbing-ideation"), build_ideation("style-ideation"), build_ideation_core()):
         validate(folder)
         zipdir(folder, folder + ".skill")
@@ -274,7 +284,7 @@ def main():
         z.write(os.path.join(DIST, "INSTALL.md"), os.path.join("script-system-skills-readable", "INSTALL.md"))
         for name in sorted(os.listdir(DIST)):
             folder = os.path.join(DIST, name)
-            if os.path.isdir(folder):
+            if os.path.isdir(folder) and not keep(name):
                 for d, _, files in os.walk(folder):
                     for f in sorted(files):
                         full = os.path.join(d, f)
