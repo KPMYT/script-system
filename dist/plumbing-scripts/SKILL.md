@@ -5,7 +5,7 @@ description: "Script steps for the operator's plumbing channels (Roger the Pipe 
 
 # Plumbing scripts (the simple way)
 
-**Version:** 2026-12-08 (library commit 2fa14ae) (P24: one free cheat-sheet CTA, no book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro. P25: the reference transcript, TOPIC or FORMAT). Before that, 2026-11-15 (P22: 14 minutes and up) and 2026-11-06 (P21: the simple way; blind test iter-09: one page plus one real model scored 8.0 against 6.2).
+**Version:** 2026-12-14 (library commit a3470e4) (P24: one free cheat-sheet CTA, no book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro. P25: the reference transcript, TOPIC or FORMAT). Before that, 2026-11-15 (P22: 14 minutes and up) and 2026-11-06 (P21: the simple way; blind test iter-09: one page plus one real model scored 8.0 against 6.2).
 
 **This pack replaces `core/workflow.md` sections 2 to 6 for the four plumbing channels.** START and the channel question (section 1) stay as they are. None of the other core files are read for these channels: everything the writer needs is here, on the channel's one page, in the cheat sheets and in one transcript.
 
@@ -137,9 +137,10 @@ SCRIPT TYPE: Classic (Roger, Mark, the Vintage Pipefitter) | Talking Head (Werne
 
 CHECK: [the program's last line] | words [n] | about [n] minutes
 
-DESCRIPTION (first two lines):
-FREE [Sheet name] Cheat Sheet: [link]
-[one line on what's on it, true to the sheet]
+DESCRIPTION:
+FREE [Sheet name] Cheat Sheet: [the channel's link for that sheet]
+
+[one paragraph summing up the video for search]
 
 PINNED COMMENT:
 [one sentence offering the same sheet, ending "link at the top of the description"]
@@ -147,7 +148,10 @@ PINNED COMMENT:
 [the VO copy]
 ```
 
-`[link]` stays as written: the VA puts the sheet's link in.
+**The description** (operator, 2026-12-14), pasted as it is into YouTube:
+- **Line one,** word for word: `FREE [Sheet name] Cheat Sheet: ` and the chosen sheet's link from the channel's page ("The cheat-sheet links"). Each channel has its own eight links; never another channel's.
+- **Then one paragraph** that sums up the video for search: about 80 to 150 words, in full, plain sentences. Work in the words a viewer would type into YouTube for this problem: the title's main words, the fixture or product, the problem in everyday terms, the fixes and things the video covers (for example "hydrogen peroxide", "toilet bowl ring", "hard water stains", "citric acid"). Only what the script really covers, in the order it covers it; no promise beyond it.
+- **Never in the description:** the book, any other link, hashtags, a keyword list, timestamps, or claims the script doesn't make.
 
 **Classic (Roger, Mark, the Vintage Pipefitter):** the CTA and the subscribe line are written inline as ordinary narration. No markers anywhere.
 

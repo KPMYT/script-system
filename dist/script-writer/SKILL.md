@@ -5,7 +5,7 @@ description: Writes YouTube scripts for the operator's channels. Runs whenever s
 
 # Script writer (the core)
 
-**Version:** 2026-12-08 (library commit 2fa14ae)
+**Version:** 2026-12-14 (library commit a3470e4)
 
 When someone types **START**, open `core/workflow.md` (in this skill's folder) and follow section 1: the channel question.
 

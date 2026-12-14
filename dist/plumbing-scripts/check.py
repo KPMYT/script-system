@@ -36,6 +36,10 @@ MIN_MINUTES = 14               # P22, 2026-11-15: 14 minutes is the floor, never
 SWEET_MAX_MINUTES = 25
 
 # P24 (operator, 2026-12-08): one free cheat sheet per video, no book.
+# the description's first line links the chosen sheet on the channel's own site (operator, 2026-12-14; the persona pages list them)
+SHEET_LINK = {"00": "survival", "01": "unclog", "02": "neverclog", "03": "toilet", "04": "remedies", "05": "fittings", "06": "limescale", "07": "waterheater"}
+TITLE_STOP = {"this", "that", "these", "those", "your", "with", "from", "will", "what", "when", "they", "them", "have", "been", "every", "never", "things", "thing", "should", "would", "could", "just", "into", "about", "more", "than", "here", "there", "it's", "you've", "don't", "doesn't", "isn't", "carries", "works", "work"}
+DESC_MIN, DESC_MAX = 50, 200    # the description's paragraph, in words (aim for about 80 to 150)
 CLOSE_LINE = {True: "It's free to download, and it's the top link in the description.",
               False: "It is free to download, and it is the top link in the description."}  # no-contraction voices (Mark, Werner)
 CTA_START_MIN = 0.25           # the CTA starts after the first 25% of the words...
@@ -58,7 +62,7 @@ COMMENT_END = r"\bI read every ?one\b"
 
 CHANNELS = {
     "roger": {
-        "name": "Roger the Pipe Guy", "wpm": 170, "type": "classic",
+        "name": "Roger the Pipe Guy", "site": "rogerthepipeguybooks.com", "wpm": 170, "type": "classic",
         "tenure": 45, "contractions": True,
         "facts": set(),
         "ban": [
@@ -70,7 +74,7 @@ CHANNELS = {
         ],
     },
     "mark": {
-        "name": "Mark Silverbridge", "wpm": 181, "type": "classic",
+        "name": "Mark Silverbridge", "site": "marksilverbridge.com", "wpm": 181, "type": "classic",
         "tenure": 40, "contractions": False,
         "facts": set(),
         "ban": [
@@ -79,7 +83,7 @@ CHANNELS = {
         "once": [],
     },
     "vintage": {
-        "name": "The Vintage Pipefitter", "wpm": 190, "type": "classic",
+        "name": "The Vintage Pipefitter", "site": "vintagepipefitter.com", "wpm": 190, "type": "classic",
         "tenure": 45, "contractions": True,
         "facts": set(),
         "ban": [
@@ -92,7 +96,7 @@ CHANNELS = {
         ],
     },
     "werner": {
-        "name": "Werner Finkbeiner", "wpm": 181, "type": "talking",
+        "name": "Werner Finkbeiner", "site": "wernerfinkbeiner.com", "wpm": 181, "type": "talking",
         "tenure": 30, "contractions": False,
         "facts": set(),
         "ban": [
@@ -336,7 +340,7 @@ def main():
                 fail("cheat sheet", "the CHEAT SHEET: line needs its reason ('because ...')")
 
     # Keep only the script if a whole output was pasted; drop the header lines and a TEST label line.
-    raw = re.split(r"\n\s*(?:CHECK:|VO COPY|DESCRIPTION \(|PINNED COMMENT:)", "\n" + full)[0]
+    raw = re.split(r"\n\s*(?:CHECK:|VO COPY|DESCRIPTION(?: \(|:)|PINNED COMMENT:)", "\n" + full)[0]
     raw = re.sub(r"^[ \t]*(?:CHEAT SHEET|SCRIPT TYPE):[^\n]*$", "", raw, flags=re.M)
     raw = re.sub(r"^\s*TEST\b[^\n]*\n", "", raw.lstrip())
     lines = raw.strip("\n").split("\n")
@@ -557,16 +561,37 @@ def main():
 
     # the description and the pinned comment, when the whole output was given
     if hm and sheet_name and re.search(r"^\s*SCRIPT TYPE:", full, re.M):
-        dm = re.search(r"DESCRIPTION \(first two lines\):[ \t]*\n+[ \t]*([^\n]+)\n[ \t]*([^\n]+)", full)
+        dm = re.search(r"^DESCRIPTION:[ \t]*\n+[ \t]*([^\n]+)\n(.*?)(?=^\s*PINNED COMMENT:|\Z)", full, re.M | re.S)
         pm = re.search(r"PINNED COMMENT:[ \t]*\n+[ \t]*([^\n]+)", full)
         if not dm:
-            fail("description", "no 'DESCRIPTION (first two lines):' block under the script")
+            fail("description", "no 'DESCRIPTION:' block under the script (its first line the sheet's link, then one paragraph)")
         else:
+            line1, para = dm.group(1).strip(), dm.group(2).strip()
             name_pat = r"[\s\-]+".join(map(re.escape, bare(sheet_name).split()))
-            if not re.match(r"^FREE (?:The )?" + name_pat + r" Cheat Sheet: ", dm.group(1).strip(), re.I):
-                fail("description", f"line one must read 'FREE {spoken_sheet(sheet_name)}: [link]', found \"{dm.group(1).strip()[:100]}\"")
-            if re.search(r"\bbook\b|\be-?book\b", dm.group(2), re.I):
-                fail("description", "line two mentions the book")
+            url = f"https://{ch['site']}/{SHEET_LINK.get(num, '?')}"
+            if not re.match(r"^FREE (?:The )?" + name_pat + r" Cheat Sheet: ", line1, re.I):
+                fail("description", f"line one must read 'FREE {spoken_sheet(sheet_name)}: {url}', found \"{line1[:100]}\"")
+            elif not line1.endswith(": " + url):
+                fail("description", f"line one's link must be this channel's link for sheet {num}: {url} (found \"{line1.split(': ', 1)[-1][:80]}\")")
+            if not para:
+                fail("description", "no paragraph after the link line: one paragraph summing up the video for search")
+            else:
+                if re.search(r"\n\s*\n", para):
+                    fail("description", "one paragraph only after the link line")
+                pw = len(norm_words(para))
+                if not DESC_MIN <= pw <= DESC_MAX:
+                    fail("description", f"the paragraph runs {pw} words; about 80 to 150 (between {DESC_MIN} and {DESC_MAX})")
+                if re.search(r"\bbook\b|\be-?books?\b", para, re.I):
+                    fail("description", "the paragraph mentions the book")
+                if re.search(r"https?://|www\.|\.com\b|\.net\b|\.org\b", para, re.I):
+                    fail("description", "a link in the paragraph (the only link is the sheet's, on line one)")
+                if re.search(r"(?:^|\s)#\w", para):
+                    fail("description", "a hashtag in the paragraph")
+                tw = {w for w in norm_words(a.title) if len(w) > 3 and w not in TITLE_STOP}
+                hit = tw & set(norm_words(para))
+                if tw and len(hit) < min(2, len(tw)):
+                    fail("description", f"the paragraph uses too few of the title's words for search ({', '.join(sorted(hit)) or 'none'} of {', '.join(sorted(tw))})")
+                infos.append(f"INFO description: {pw} words; the title's words in it: {', '.join(sorted(hit)) or 'none'}")
         if not pm:
             fail("pinned comment", "no 'PINNED COMMENT:' line under the script")
         else:

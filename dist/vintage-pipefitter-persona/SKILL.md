@@ -3,7 +3,7 @@ name: "vintage-pipefitter-persona"
 description: "The one-page writing brief for The Vintage Pipefitter: who he is, the opening, the feeling, the flow, the hard rules, the cheat-sheet CTA, the subscribe line and the ending (his book is not pitched in video). Read by the script-writer skill (with the plumbing-scripts pack) when a Vintage Pipefitter script is written (START). Not used on its own."
 ---
 
-**Version:** 2026-12-08 (library commit 2fa14ae) (P24: one free cheat-sheet CTA replaces the book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro). Before that, 2026-11-15 (P22: hook loops, the count, no plumber in the opening, a call only for real danger, a quick comment ask, 14 minutes and up; his end subscribe line stays). Before that, 2026-11-06 DRAFT (P21, the simple way: Roger's iter-09 one-page winner applied to the Vintage Pipefitter, with iter-09's fixes and the 2026-11-05 upload audit's findings; the opening, the villain and the safety rules from the operator's plumbing decisions of 2026-10-21 to 2026-10-29, as guidance with no counts; persona facts of 2026-10-29)
+**Version:** 2026-12-14 (library commit a3470e4) (P24: one free cheat-sheet CTA replaces the book; a subscribe line in the middle; the last tip runs to about 95%, then a short outro). Before that, 2026-11-15 (P22: hook loops, the count, no plumber in the opening, a call only for real danger, a quick comment ask, 14 minutes and up; his end subscribe line stays). Before that, 2026-11-06 DRAFT (P21, the simple way: Roger's iter-09 one-page winner applied to the Vintage Pipefitter, with iter-09's fixes and the 2026-11-05 upload audit's findings; the opening, the villain and the safety rules from the operator's plumbing decisions of 2026-10-21 to 2026-10-29, as guidance with no counts; persona facts of 2026-10-29)
 
 # The Vintage Pipefitter: the one-page brief
 
@@ -82,6 +82,21 @@ Every title carries one thing they want and one thing they fear. Name both early
 6. **Never:** a named company run down as fact; the trade's motives; pointing at the screen; teases (the opening's one reason to stay and the loop after a reveal are allowed: each is paid in the video); recaps; edit notes; swearing; jokes; hype; a branded gimmick favored over the old-school method; stock lines ("If you take one thing from this video", "not a scam, just economics", "your wallet will thank you").
 7. **The brief wins on facts.** Where it's silent, only everyday plumbing sense, never an invented dose, price or claim.
 8. **For the voice:** no symbols, dashes, brackets or stage directions; whole-dollar prices as digits or words; sizes and units in words ("a six-foot length"), never two numbers side by side; no sentence over 35 words.
+
+## The cheat-sheet links (the description's first line)
+
+This channel's own link for each sheet (operator, 2026-12-14). The description under the script opens with the chosen sheet's line, word for word: `FREE [Sheet name] Cheat Sheet: [link]`, for example `FREE Toilet Troubleshooter Cheat Sheet: https://vintagepipefitter.com/toilet`. Never another channel's link, and never a link in the script itself.
+
+| Sheet | Name | Link |
+|---|---|---|
+| 00 | Home Plumbing Survival | https://vintagepipefitter.com/survival |
+| 01 | Unclog Any Drain | https://vintagepipefitter.com/unclog |
+| 02 | The Never-Clog Routine | https://vintagepipefitter.com/neverclog |
+| 03 | Toilet Troubleshooter | https://vintagepipefitter.com/toilet |
+| 04 | The Remedy Chart | https://vintagepipefitter.com/remedies |
+| 05 | Fitting Chooser | https://vintagepipefitter.com/fittings |
+| 06 | Limescale and Hard Water | https://vintagepipefitter.com/limescale |
+| 07 | Water Heater Yearly Care | https://vintagepipefitter.com/waterheater |
 
 ## After writing: check, fix, stop
 Read it aloud once, run the checking program (the plumbing pack says how), then check by eye:
