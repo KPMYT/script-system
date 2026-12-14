@@ -137,9 +137,10 @@ SCRIPT TYPE: Classic (Roger, Mark, the Vintage Pipefitter) | Talking Head (Werne
 
 CHECK: [the program's last line] | words [n] | about [n] minutes
 
-DESCRIPTION (first two lines):
-FREE [Sheet name] Cheat Sheet: [link]
-[one line on what's on it, true to the sheet]
+DESCRIPTION:
+FREE [Sheet name] Cheat Sheet: [the channel's link for that sheet]
+
+[one paragraph summing up the video for search]
 
 PINNED COMMENT:
 [one sentence offering the same sheet, ending "link at the top of the description"]
@@ -147,7 +148,10 @@ PINNED COMMENT:
 [the VO copy]
 ```
 
-`[link]` stays as written: the VA puts the sheet's link in.
+**The description** (operator, 2026-12-14), pasted as it is into YouTube:
+- **Line one,** word for word: `FREE [Sheet name] Cheat Sheet: ` and the chosen sheet's link from the channel's page ("The cheat-sheet links"). Each channel has its own eight links; never another channel's.
+- **Then one paragraph** that sums up the video for search: about 80 to 150 words, in full, plain sentences. Work in the words a viewer would type into YouTube for this problem: the title's main words, the fixture or product, the problem in everyday terms, the fixes and things the video covers (for example "hydrogen peroxide", "toilet bowl ring", "hard water stains", "citric acid"). Only what the script really covers, in the order it covers it; no promise beyond it.
+- **Never in the description:** the book, any other link, hashtags, a keyword list, timestamps, or claims the script doesn't make.
 
 **Classic (Roger, Mark, the Vintage Pipefitter):** the CTA and the subscribe line are written inline as ordinary narration. No markers anywhere.
 

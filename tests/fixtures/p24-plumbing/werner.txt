@@ -152,9 +152,10 @@ Then tell me in the comments: what was on your stem? I read every one.
 
 CHECK: see tests/run_checks.py
 
-DESCRIPTION (first two lines):
-FREE Never-Clog Routine Cheat Sheet: [link]
-A few minutes a week that keep every drain in the house running clear, from the strainers to the yearly checks.
+DESCRIPTION:
+FREE Never-Clog Routine Cheat Sheet: https://wernerfinkbeiner.com/neverclog
+
+Why does your sink stopper get stuck, and what is the five dollar grease every German plumber carries? Werner Finkbeiner explains the causes of a stuck bathroom sink stopper, from hair and toothpaste build-up to an overtightened pivot nut and a sticky push button, and why silicone grease is the cure. He shows how to take apart and clean a lift rod pop-up stopper and a push button drain, how to grease the parts so they move freely again, how to tell when a part is finished and needs replacing, and the simple yearly maintenance that keeps the stopper working. A careful, German way to fix a stuck drain stopper yourself.
 
 PINNED COMMENT:
 For the stopper clean and the rest of the routine, grab the free Never-Clog Routine Cheat Sheet, link at the top of the description.

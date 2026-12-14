@@ -60,9 +60,10 @@ What year did you open the bottle under your sink? Put your best guess in the co
 
 CHECK: see tests/run_checks.py
 
-DESCRIPTION (first two lines):
-FREE Toilet Troubleshooter Cheat Sheet: [link]
-Find the fault from what your toilet is doing: clogs, running, weak flush, leaks at the base, with the fix for each.
+DESCRIPTION:
+FREE Toilet Troubleshooter Cheat Sheet: https://rogerthepipeguybooks.com/toilet
+
+Hydrogen peroxide can lift the ring in your toilet bowl overnight, but most people use it wrong and decide it stopped working. Roger the Pipe Guy walks through the five mistakes that kill it: an old bottle of peroxide that has gone flat, pouring it into a full bowl of water, flushing before it has had time to work, keeping it in a clear spray bottle, and asking it to clean hard water stains and mineral rings it cannot touch. You will learn how to test your peroxide, how to drop the water level so it reaches the toilet ring at full strength, how long to leave it, how to tell slime from limescale with your fingernail, and when citric acid is the right cleaner instead. Cheap, safe toilet cleaning tips for a cleaner bowl without scrubbing.
 
 PINNED COMMENT:
 If your toilet is doing something odd, grab the free Toilet Troubleshooter Cheat Sheet, link at the top of the description.

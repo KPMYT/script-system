@@ -81,6 +81,21 @@ Every title carries one thing they want and one thing they fear. Name both early
 7. **The brief wins on facts.** Where it's silent, only everyday plumbing sense, never an invented dose, price or claim.
 8. **For the voice:** no symbols, dashes, brackets or stage directions; whole-dollar prices as digits or words; sizes and units in words ("three-quarters of an inch"), never two numbers side by side; no sentence over 35 words.
 
+## The cheat-sheet links (the description's first line)
+
+This channel's own link for each sheet (operator, 2026-12-14). The description under the script opens with the chosen sheet's line, word for word: `FREE [Sheet name] Cheat Sheet: [link]`, for example `FREE Toilet Troubleshooter Cheat Sheet: https://rogerthepipeguybooks.com/toilet`. Never another channel's link, and never a link in the script itself.
+
+| Sheet | Name | Link |
+|---|---|---|
+| 00 | Home Plumbing Survival | https://rogerthepipeguybooks.com/survival |
+| 01 | Unclog Any Drain | https://rogerthepipeguybooks.com/unclog |
+| 02 | The Never-Clog Routine | https://rogerthepipeguybooks.com/neverclog |
+| 03 | Toilet Troubleshooter | https://rogerthepipeguybooks.com/toilet |
+| 04 | The Remedy Chart | https://rogerthepipeguybooks.com/remedies |
+| 05 | Fitting Chooser | https://rogerthepipeguybooks.com/fittings |
+| 06 | Limescale and Hard Water | https://rogerthepipeguybooks.com/limescale |
+| 07 | Water Heater Yearly Care | https://rogerthepipeguybooks.com/waterheater |
+
 ## After writing: check, fix, stop
 Read it aloud once, run the checking program (the plumbing pack says how), then check by eye:
 - the point first, the count, one reason to stay that the last tip pays, and the first tip by about 45 seconds

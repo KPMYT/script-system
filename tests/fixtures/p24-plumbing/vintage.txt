@@ -64,9 +64,10 @@ Which one of the eight has been going down your sink? Tell me in the comments. I
 
 CHECK: see tests/run_checks.py
 
-DESCRIPTION (first two lines):
-FREE Never-Clog Routine Cheat Sheet: [link]
-A few minutes a week that keep every drain in the house running clear: what never goes down, and the routine.
+DESCRIPTION:
+FREE Never-Clog Routine Cheat Sheet: https://vintagepipefitter.com/neverclog
+
+These are the 8 things you should never pour down your drains, and what to do with each one instead. The Vintage Pipefitter covers cooking grease and oil, chemical drain cleaner, coffee grounds, flour and starches, paint and paint thinner, boiling water on PVC pipes, flushable wipes, and bleach mixed with other cleaners. For each one you will hear what it does inside your pipes, the old-fashioned habit that keeps it out of the drain, and the cheap fix if a clog has already started. Plain advice for a clog-free kitchen sink, bathroom drain and sewer line, from the way the old plumbers did it.
 
 PINNED COMMENT:
 The whole routine that keeps your drains clear is on one page in the free Never-Clog Routine Cheat Sheet, link at the top of the description.

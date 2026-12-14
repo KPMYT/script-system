@@ -1103,12 +1103,23 @@ check("103. P24: an outro of more than about 8% after the last tip fails (Roger,
 
 # 104. the description and the pinned comment under the script
 P,ci,tail=fx24("roger")
-cases104={"no description":(re.sub(r"DESCRIPTION \(first two lines\):\n[^\n]*\n[^\n]*\n","",tail),"FAIL description: no 'DESCRIPTION"),
-          "the book in line two":(tail.replace("with the fix for each.","with the fix for each, and more in my book."),"FAIL description: line two mentions the book"),
+R104="https://rogerthepipeguybooks.com/toilet"; para104=re.search(R104+r"\n\n([^\n]+)\n",tail).group(1)
+cases104={"no description":(re.sub(r"DESCRIPTION:\n[^\n]*\n\n[^\n]*\n","",tail),"FAIL description: no 'DESCRIPTION:' block"),
+          "the link left as [link]":(tail.replace(R104,"[link]"),"FAIL description: line one's link must be this channel's link"),
+          "another channel's link":(tail.replace(R104,"https://marksilverbridge.com/toilet"),"FAIL description: line one's link must be this channel's link"),
+          "the wrong sheet's link":(tail.replace(R104,"https://rogerthepipeguybooks.com/unclog"),"FAIL description: line one's link must be this channel's link"),
+          "no FREE line":(tail.replace("FREE Toilet Troubleshooter Cheat Sheet: ","Get the sheet: "),"FAIL description: line one must read"),
+          "no paragraph":(tail.replace("\n\n"+para104,""),"FAIL description: no paragraph after the link line"),
+          "a too-short paragraph":(tail.replace(para104,"Hydrogen peroxide tips for a cleaner toilet."),"FAIL description: the paragraph runs"),
+          "two paragraphs":(tail.replace(" You will learn"," \n\nYou will learn"),"FAIL description: one paragraph only"),
+          "the book in the paragraph":(tail.replace("without scrubbing.","without scrubbing, and more in my book."),"FAIL description: the paragraph mentions the book"),
+          "a link in the paragraph":(tail.replace("without scrubbing.","without scrubbing. More at www.example.com."),"FAIL description: a link in the paragraph"),
+          "a hashtag":(tail.replace("without scrubbing.","without scrubbing. #plumbing"),"FAIL description: a hashtag"),
+          "none of the title's words":(tail.replace(para104," ".join(["Roger explains the five usual mistakes people make with a cheap bathroom cleaner, and the simple habits that make it work again in a few minutes."]*4)),"FAIL description: the paragraph uses too few of the title's words"),
           "a two-sentence pinned comment":(tail.replace("If your toilet is doing something odd, grab","Toilet acting odd? Grab"),"FAIL pinned comment: one sentence"),
           "a pinned comment ending elsewhere":(tail.replace("link at the top of the description.","link below."),"FAIL pinned comment: it must end")}
 bad104=[lab for lab,(t,want) in cases104.items() if want not in run24("roger",P,t)[1]]
-check("104. P24: a missing description, the book in its second line, a two-sentence pinned comment and one not ending 'link at the top of the description' fail",
+check("104. P24 + description (operator 2026-12-14): a missing description, a wrong or missing link (another channel's, another sheet's, [link]), no paragraph, a short or split paragraph, the book, a link or hashtag in it, none of the title's words, and a bad pinned comment all fail",
       not bad104, f"not failing: {bad104}")
 
 # 105. P25: the reference transcript is guarded like a model (follow its steps, never its words); with neither brief nor reference, check.py refuses
@@ -1181,6 +1192,22 @@ pages111=[n for n in ("roger-the-pipe-guy","mark-silverbridge","vintage-pipefitt
 check("111. a drain with chemical cleaner in it is never opened: opening it fails, a trap job beside a cleaner line with no 'never open' fails, saying so passes; the pack drops a reference's false claim; all four pages",
       "FAIL safety: a drain opened with chemical cleaner in it" in r111a[1] and "FAIL safety: chemical cleaner and taking the drain apart" in r111b[1] and r111c[0]==0
       and "a claim that a cheat sheet says is false or doesn't work" in sk111 and not pages111, r111a[1][-300:]+r111b[1][-300:]+r111c[1][-300:]+str(pages111))
+
+# 112. the operator, 2026-12-14: each channel's eight sheet links on its persona page are the ones check.py holds, and the pack asks for the description
+src112=open(f"{PL}/check.py").read()
+CH112=eval(re.search(r"^CHANNELS\s*=\s*(\{.*?^\})",src112,re.M|re.S).group(1)); SL112=eval(re.search(r"^SHEET_LINK\s*=\s*(\{.*?\})",src112,re.M|re.S).group(1))
+pages112={"roger":"roger-the-pipe-guy","mark":"mark-silverbridge","vintage":"vintage-pipefitter","werner":"werner-finkbeiner"}
+bad112=[]
+for c,n in pages112.items():
+    pg=open(f"{PERS}/{n}.md").read(); site=CH112[c]["site"]
+    rows=dict(re.findall(r"^\| (0\d) \| [^|]+ \| (https://\S+) \|$",pg,re.M))
+    want={k:f"https://{site}/{v}" for k,v in SL112.items()}
+    if rows!=want: bad112.append(f"{n}: {rows}")
+    other=[s2 for c2,s2 in ((c2,CH112[c2]["site"]) for c2 in pages112) if c2!=c and s2 in pg]
+    if other: bad112.append(f"{n} names another channel's site: {other}")
+sk112=open(f"{PL}/SKILL.md").read()
+check("112. the description (operator 2026-12-14): each plumbing page lists its own eight sheet links, matching check.py, and no other channel's; the pack's output ends with DESCRIPTION: (link line, one paragraph) and the pinned comment",
+      not bad112 and "DESCRIPTION:\nFREE [Sheet name] Cheat Sheet: [the channel's link for that sheet]" in sk112 and "PINNED COMMENT:" in sk112, str(bad112)[:900])
 
 for name,ok,detail in results:
     print(("PASS " if ok else "FAIL ")+name+("" if ok else f"\n      -> {detail[:900]}"))

@@ -104,9 +104,10 @@ Which one is worst in your house right now, the toilet, the tub or the sink? Tel
 
 CHECK: see tests/run_checks.py
 
-DESCRIPTION (first two lines):
-FREE Remedy Chart Cheat Sheet: [link]
-What each household cleaner is good for, where not to use it, and the mixes you must never make.
+DESCRIPTION:
+FREE Remedy Chart Cheat Sheet: https://marksilverbridge.com/remedies
+
+Three cheap powders from the grocery store will save you hours of scrubbing toilets, tubs and sinks. Mark Silverbridge shows how to use citric acid on the toilet ring and hard water scale, baking soda on the bathtub soap scum line, and borax on sink stains and dingy grout, with the right amounts, how long to leave each one, and the surfaces to keep them off. You will learn why bleach keeps losing to some stains, which cleaning powder matches which mess, and the safety rules for never mixing cleaners. Simple bathroom cleaning tips that cost a few dollars and work better than harder scrubbing.
 
 PINNED COMMENT:
 Before you mix anything under your sink, read the free Remedy Chart Cheat Sheet, link at the top of the description.
